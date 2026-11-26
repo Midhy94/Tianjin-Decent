@@ -1086,6 +1086,21 @@ export const PRODUCTS = [
     "heroImage": "/src/assets/images/hot-dip-galvanized-steel-pipe.webp",
     "gallery": [
       {
+        "src": "/src/assets/images/scaffold-pipe-bundles-export.webp",
+        "title": "Finished HDG Scaffolding Pipe Export Packaging Bundles",
+        "note": "Hexagonal export bundling with heavy-duty steel tension bands, blue identification rings, and protective end arrangements engineered for maritime container shipment."
+      },
+      {
+        "src": "/src/assets/images/scaffold-pipe-bs1139-marking.webp",
+        "title": "BS 1139 / EN 39 Mill Embossed Tube Marking",
+        "note": "Permanent hot-embossed mill identification (BS1139 OD 48.3MMX4.0MMX6.0M) providing full traceability to EN 10204 Type 3.1 inspection certificate."
+      },
+      {
+        "src": "/src/assets/images/scaffold-pipe-factory-staging.webp",
+        "title": "Factory Storage Yard & Multi-Tier Stacking",
+        "note": "Multi-tier factory storage of hot-dip galvanized scaffolding tubes in hexagonal strapped bundles ready for immediate global logistics dispatch."
+      },
+      {
         "src": "/src/assets/images/hot-dip-galvanized-steel-pipe.webp",
         "title": "Hot-dip Galvanized Round Steel Pipe Bundles",
         "note": "Hexagonal bundled hot-dip galvanized round steel pipes fitted with yellow protective end caps, engineered to ASTM A53, BS 1387, and GB/T 3091 for low-pressure fluid transportation, gas lines, fire protection, and structural framing."
@@ -1146,6 +1161,173 @@ export const PRODUCTS = [
       {
         "label": "Packaging",
         "value": "Hexagonal bundles strapped with steel bands, plastic end protection caps fitted"
+      },
+      {
+        "label": "Scaffolding Tube Specification",
+        "value": "Ø 48.3 mm (2.9 mm, 3.2 mm, 3.4/3.76 mm, 4.0 mm wall thicknesses)"
+      },
+      {
+        "label": "Galvanizing Standard",
+        "value": "EN ISO 1461 (≥ 70 µm / 500 g/m² average coating on scaffolding tubes)"
+      },
+      {
+        "label": "Scaffolding Standards",
+        "value": "BS EN 39 Type 4, BS 1139-1.1, EN 10219, EN ISO 1461"
+      }
+    ],
+    "wallThicknessSpecs": [
+      {
+        "standard": "EN 39 Type 4 / BS 1139",
+        "yieldStress": "235 N/mm² (34 ksi) minimum yield stress",
+        "nominalWallThickness": "4.0 mm (min 3.6 mm, 4.37 kg/m)",
+        "description": "Heavy duty scaffolding tube specification (Note: BS 1139 tubing is equivalent and is acceptable)."
+      },
+      {
+        "standard": "EN 39 Type 3",
+        "yieldStress": "235 N/mm² (34 ksi) minimum yield stress",
+        "nominalWallThickness": "3.2 mm (3.56 kg/m)",
+        "description": "Standard modular scaffolding tube specification conforming to BS EN 39 Type 3."
+      },
+      {
+        "standard": "EN 10219",
+        "yieldStress": "320 N/mm² (46 ksi) minimum yield stress",
+        "nominalWallThickness": "3.2 mm (0.125 in) nominal wall thickness",
+        "description": "Standard modular high-yield scaffolding tube with 320 MPa minimum yield stress and 3.2 mm nominal wall."
+      },
+      {
+        "standard": "EN 10219",
+        "yieldStress": "460 N/mm² (67 ksi) minimum yield stress",
+        "nominalWallThickness": "2.9 mm (0.114 in) nominal wall thickness",
+        "description": "High-tensile cold-formed welded structural tube with 460 MPa minimum yield stress and 2.9 mm nominal wall."
+      },
+      {
+        "standard": "ASTM A500, Grade B",
+        "yieldStress": "290 N/mm² (42 ksi) minimum yield stress",
+        "nominalWallThickness": "3.4 mm (0.13 in) or 3.76 mm (0.15 in) nominal wall thickness",
+        "description": "North American structural specification for cold-formed welded carbon steel hollow sections."
+      }
+    ],
+    "wallThicknessNote": "Note: BS 1139 tubing is equivalent and is acceptable.",
+    "standardSizesTables": [
+      {
+        "title": "HDG Scaffolding Pipe Technical Specifications (EN 39 Type 3 vs Type 4)",
+        "subtitle": "Standard outside diameter 48.3 mm (1½ in) comparison between standard and heavy-duty scaffolding tubes.",
+        "columns": [
+          "Technical Parameter",
+          "EN 39 Type 3",
+          "EN 39 Type 4",
+          "Applicable Standard"
+        ],
+        "rows": [
+          [
+            "Outside diameter",
+            "48.3 mm (±0.5 mm)",
+            "48.3 mm (±0.5 mm)",
+            "BS EN 39 / BS 1139-1.1"
+          ],
+          [
+            "Nominal wall thickness",
+            "3.2 mm",
+            "4.0 mm (min 3.6 mm)",
+            "BS EN 39 / BS 1139-1.1"
+          ],
+          [
+            "Approx. inside diameter",
+            "41.9 mm",
+            "40.3 mm",
+            "Calculated nominal bore"
+          ],
+          [
+            "Theoretical weight",
+            "3.56 kg/m",
+            "4.37 kg/m",
+            "BS EN 39 specification"
+          ],
+          [
+            "Weight per 6 metres",
+            "21.36 kg",
+            "26.22 kg",
+            "Standard bundle length"
+          ],
+          [
+            "Typical application",
+            "General scaffolding",
+            "Heavy-duty scaffolding",
+            "Industrial & offshore projects"
+          ]
+        ]
+      },
+      {
+        "title": "Hot-Dip Galvanizing (HDG) Coating Thickness (EN ISO 1461)",
+        "subtitle": "Minimum average zinc coating thickness requirements for corrosion protection under EN ISO 1461.",
+        "columns": [
+          "Steel Thickness Range",
+          "Average Coating Thickness",
+          "Equivalent Zinc Mass",
+          "Galvanizing Specification"
+        ],
+        "rows": [
+          [
+            "1.5 mm to 3.0 mm",
+            "55 µm",
+            "≥ 390 g/m²",
+            "Continuous HDG immersion"
+          ],
+          [
+            "Above 3.0 mm to 6.0 mm",
+            "70 µm",
+            "≥ 500 g/m²",
+            "Standard for 3.2 mm & 4.0 mm tubes"
+          ],
+          [
+            "Above 6.0 mm",
+            "85 µm",
+            "≥ 610 g/m²",
+            "Heavy structural steelwork"
+          ]
+        ]
+      },
+      {
+        "title": "Recommended Procurement Specification & Inspection Criteria",
+        "subtitle": "Technical datasheet parameters and quality verification criteria for industrial scaffolding procurement.",
+        "columns": [
+          "Inspection Parameter",
+          "Technical Requirement",
+          "Verification Method",
+          "Documentation"
+        ],
+        "rows": [
+          [
+            "Manufacturing Process",
+            "ERW welded steel tube",
+            "Continuous longitudinal weld seam",
+            "Production inspection log"
+          ],
+          [
+            "Steel Grade",
+            "S235GT / BS EN 39 / St 37-2",
+            "Chemical ladle analysis (C, Si, Mn, P, S, Al)",
+            "Mill Test Certificate (EN 10204 3.1)"
+          ],
+          [
+            "Mechanical Properties",
+            "Yield ≥ 235 N/mm², Tensile 340–480 N/mm²",
+            "Tensile & flattening test per lot",
+            "MTC 3.1 certified report"
+          ],
+          [
+            "Surface Finish",
+            "Hot-dip galvanized (EN ISO 1461)",
+            "Visual inspection and thickness gauge (≥ 70 µm)",
+            "Galvanizing quality report"
+          ],
+          [
+            "Pipe Ends & Straightness",
+            "Plain, square-cut and deburred; straightness ≤ 1 mm/m",
+            "Dimensional inspection & straightness check",
+            "Manufacturer inspection sheet"
+          ]
+        ]
       }
     ],
     "features": [
@@ -1175,12 +1357,29 @@ export const PRODUCTS = [
       {
         "name": "GB/T 3091",
         "description": "Welded steel pipes for low pressure fluid delivery"
+      },
+      {
+        "name": "BS EN 39",
+        "description": "Loose steel tubes for tube and coupler scaffolds — Technical delivery conditions (Type 3: 3.2 mm, Type 4: 4.0 mm)"
+      },
+      {
+        "name": "BS 1139 (Part 1.1)",
+        "description": "Metal scaffolding — Specification for steel tubes"
+      },
+      {
+        "name": "EN ISO 1461",
+        "description": "Hot dip galvanized coatings on fabricated iron and steel articles — Specifications and test methods"
+      },
+      {
+        "name": "EN 10219",
+        "description": "Cold formed welded structural hollow sections of non-alloy and fine grain steels"
       }
     ],
     "relatedProducts": [
       "black-carbon-steel-round-pipe",
       "galvanized-seamless-steel-pipe",
-      "plastic-coated-composite-steel-pipe"
+      "plastic-coated-composite-steel-pipe",
+      "couplers"
     ],
     "categoryName": "Steel pipe/tube",
     "subcategory": "Hot-dip Galvanized Round Pipe"
@@ -3219,7 +3418,8 @@ export const PRODUCTS = [
       "ringlock-system",
       "cuplock-scaffolding-system",
       "kwikstage-scaffolding-system",
-      "scaffold-steel-props"
+      "scaffold-steel-props",
+      "hot-dip-galvanized-steel-pipe"
     ],
     "categoryName": "Scaffolding & Accessories",
     "subcategory": "Couplers"
@@ -3582,8 +3782,8 @@ export function getProductBySlug(slug) {
   if (slug === 'steel-prop-shoring') {
     return PRODUCTS.find(p => p.slug === 'scaffold-steel-props');
   }
-  if (slug === 'scaffold-tube-48') {
-    return PRODUCTS.find(p => p.slug === 'couplers') || PRODUCTS.find(p => p.slug === 'hot-dip-galvanized-steel-pipe');
+  if (slug === 'scaffold-tube-48' || slug === 'hdg-scaffolding-pipe' || slug === 'scaffolding-pipe') {
+    return PRODUCTS.find(p => p.slug === 'hot-dip-galvanized-steel-pipe');
   }
   if (slug === 'straight-seam-welded-steel-pipe' || slug === 'welded-erw-steel-pipes') {
     return PRODUCTS.find(p => p.slug === 'black-carbon-steel-round-pipe');
