@@ -1893,16 +1893,6 @@ export const PRODUCTS = [
         "src": "/src/assets/images/hot-dip-galvanized-steel-pipe.jpg",
         "title": "Precision Zinc Coating & Clean Surface Execution",
         "note": "Evenly dipped 55–100 µm sacrificial zinc coating providing comprehensive internal and external protection against corrosion."
-      },
-      {
-        "src": "/src/assets/images/seamless-steel-pipes.jpg",
-        "title": "Solid Billet Pierced Seamless Tubing Core",
-        "note": "100% seam-free cylindrical steel body with uniform wall thickness for high-pressure, high-temperature, and sub-zero service."
-      },
-      {
-        "src": "/src/assets/images/seamless-steel-pipes-bundles.webp",
-        "title": "Finished Pipe Packaging & Export Bundling",
-        "note": "Standard hexagonal steel wire bundling with protective end caps, beveled ends, and MTC 3.1 inspection traceability."
       }
     ],
     "specifications": [
