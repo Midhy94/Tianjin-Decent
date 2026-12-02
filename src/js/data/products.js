@@ -131,7 +131,7 @@ export const CATEGORY_META = {
     label: 'Steel plate/sheet',
     shortLabel: 'Steel plate/sheet',
     description: 'Hot rolled coils (HR), Cold rolled coils (CCR), Pre-galvanized coils, and Color coated coils (PPGZI).',
-    image: '/src/assets/images/hr-steel-coils.webp',
+    image: 'src/assets/images/hr-steel-coils.webp',
     subcategories: [
       'Hot rolled coils (HR)',
       'Cold rolled coils (CCR)',
@@ -144,7 +144,7 @@ export const CATEGORY_META = {
     label: 'Steel section/profile',
     shortLabel: 'Steel section/profile',
     description: 'H/I/U Beams & Channel, IPE / UPN, Angle Bar, Square Bar, Round Bar, and Flat Bar.',
-    image: '/src/assets/images/h-beam.webp',
+    image: 'src/assets/images/h-beam.webp',
     subcategories: [
       'H/I/U Beams & Channel',
       'IPE / UPN',
@@ -159,7 +159,7 @@ export const CATEGORY_META = {
     label: 'Steel pipe/tube',
     shortLabel: 'Steel pipe/tube',
     description: 'Hot-dip Galvanized and Black Carbon Steel (Self Color) Round & Rectangular Pipes, Seamless Pipes, Coated Composite Steel Pipe, Galvanized Seamless Steel Pipe, and Spiral Seam Submerged Arc Welded Pipe (SSAW).',
-    image: '/src/assets/images/seamless-steel-pipes.webp',
+    image: 'src/assets/images/seamless-steel-pipes.webp',
     subcategories: [
       'Hot-dip Galvanized Round Pipe',
       'Black Carbon Steel Round Pipe (Self Color)',
@@ -177,7 +177,7 @@ export const CATEGORY_META = {
     label: 'Scaffolding & Accessories',
     shortLabel: 'Scaffolding & Accessories',
     description: 'Ringlock System, Cuplock, Kwikstage, Steel prop/shoring, Steel plank/board, Staircase/beam ladder/ladder, and Couplers.',
-    image: '/src/assets/images/cuplock-facade-construction.jpg',
+    image: 'src/assets/images/cuplock-facade-construction.jpg',
     subcategories: [
       'Ringlock System',
       'Cuplock',
@@ -193,7 +193,7 @@ export const CATEGORY_META = {
     label: 'Steel wire/rod',
     shortLabel: 'Steel wire/rod',
     description: 'Wire rod, High speed wire rod, and ordinary wire rod.',
-    image: '/src/assets/images/hot-rolled-cold-drawn-galvanized-wire-rod.jpg',
+    image: 'src/assets/images/hot-rolled-cold-drawn-galvanized-wire-rod.jpg',
     subcategories: [
       'Wire rod',
       'High speed wire rod',
@@ -261,10 +261,10 @@ export const PRODUCTS = [
     "name": "Hot rolled coils (HR)",
     "shortDescription": "Hot Rolled Carbon Steel Coils in commercial, structural, and high-strength grades across 1.2–25 mm thicknesses.",
     "description": "Hot Rolled Steel Coils (HR Coils) are primary flat-rolled steel products manufactured by Tianjin Decent International Trade Co., Ltd. from verified metallurgical production partners. Sourced in Commercial, Structural, and High-Strength grades tailored to exact buyer specifications, project engineering requirements, and global destination standards.\n\nAvailable in mill finish (black surface) or Pickled & Oiled (P&O) condition with mill edge (ME) or trimmed/slit edge (TE). Supplied with full Mill Test Certificates (MTC) and third-party inspection verification (SGS / BV) upon request. Export-worthy seaworthy packing suitable for container and bulk vessel shipments.",
-    "heroImage": "/src/assets/images/hr-steel-coils.webp",
+    "heroImage": "src/assets/images/hr-steel-coils.webp",
     "gallery": [
-      "/src/assets/images/hr-steel-coils.webp",
-      "/src/assets/images/hr-steel-coils-detail.webp"
+      "src/assets/images/hr-steel-coils.webp",
+      "src/assets/images/hr-steel-coils-detail.webp"
     ],
     "specifications": [
       {
@@ -362,9 +362,9 @@ export const PRODUCTS = [
     "name": "Cold rolled coils (CCR)",
     "shortDescription": "Cold Rolled Carbon Steel Coils (CCR) in commercial and deep-drawing grades (SPCC, DC01) across 0.2–3.0 mm thicknesses.",
     "description": "Cold Rolled Coils (CCR) supplied by Tianjin Decent International Trade Co., Ltd. are flat-rolled steel products manufactured by cold reduction of hot-rolled pickled strip. Engineered for superior surface finish, uniform thickness tolerance, and exceptional ductility for stamping, bending, and roll forming.\n\nSupplied in annealed, temper-rolled condition with oiled or dry surface, with full Mill Test Certificates (MTC EN 10204 3.1) and seaworthy export packing.",
-    "heroImage": "/src/assets/images/cold-rolled-steel-coils.jpg",
+    "heroImage": "src/assets/images/cold-rolled-steel-coils.jpg",
     "gallery": [
-      "/src/assets/images/cold-rolled-steel-coils.jpg"
+      "src/assets/images/cold-rolled-steel-coils.jpg"
     ],
     "specifications": [
       {
@@ -453,9 +453,9 @@ export const PRODUCTS = [
     "name": "Pre-galvanized coils",
     "shortDescription": "Cold-formed forming-grade steel coils with continuous hot-dip zinc coating (20–275 g/m²) for bending, roll forming, and structural fabrication.",
     "description": "Pre-galvanized steel coils supplied by Tianjin Decent International Trade Co., Ltd. are cold-formed/forming-grade steel flat products produced with a continuous hot-dip zinc coating. The material is engineered specifically for roll forming, bending, precision fabrication, and general structural engineering applications.\n\nPre-galvanized steel offers exceptional corrosion resistance because zinc has more reactive chemical properties than iron, preferentially reacting with atmospheric oxygen and water vapor to form a dense, durable zinc oxide passivation film. The service life of galvanized steel plates reaches 10 to 50 years, significantly outperforming ungalvanized plates while remaining highly cost-effective compared to stainless steel or specialized alloy metals.",
-    "heroImage": "/src/assets/images/galvanized-steel-coils.jpg",
+    "heroImage": "src/assets/images/galvanized-steel-coils.jpg",
     "gallery": [
-      "/src/assets/images/galvanized-steel-coils.jpg"
+      "src/assets/images/galvanized-steel-coils.jpg"
     ],
     "specifications": [
       {
@@ -548,9 +548,9 @@ export const PRODUCTS = [
     "name": "Color coated coils (PPGZI)",
     "shortDescription": "Pre-painted galvanized steel coils (PPGI/PPGL) available in all RAL colors, multiple surface finishes (matt, wrinkle, high-gloss), and zinc coating Z40–600 g/m².",
     "description": "Color Coated Steel Coils (Pre-painted Galvanized & Galvalume Coils — PPGI / PPGL) from Tianjin Decent International Trade Co., Ltd. provide long-lasting surface protection, vibrant architectural aesthetics, and exceptional weatherability. Supplied with advanced organic paint coating systems on premium galvanized or alloy-coated steel substrates.\n\nAvailable in all international standard RAL colors, with finishes ranging from Matt and High-Gloss to Two-Side Color, Wrinkle texture, Wooden pattern, and Marble effect. Every shipment is supplied with a comprehensive Mill Test Certificate (MTC) confirming chemical composition, mechanical properties, metal thickness, zinc coating mass, paint film thickness, and heat/coil identification.",
-    "heroImage": "/src/assets/images/color-coated-coils.jpg",
+    "heroImage": "src/assets/images/color-coated-coils.jpg",
     "gallery": [
-      "/src/assets/images/color-coated-coils.jpg"
+      "src/assets/images/color-coated-coils.jpg"
     ],
     "specifications": [
       {
@@ -631,20 +631,20 @@ export const PRODUCTS = [
     "name": "H/I/U Beams & Channel",
     "shortDescription": "Heavy structural H-Beams, I-Beams, and U-Channels conforming to EN 10025 S235JR/S355JR, ASTM A36/A572, and JIS G3101.",
     "description": "Heavy structural H-Beams, I-Beams, and U-Channels supplied by Tianjin Decent International Trade Co., Ltd. are primary load-bearing profiles engineered for modern building frameworks, bridge girders, industrial workshops, and civil infrastructure.\n\nAvailable in standard wide flange, narrow flange, and channel geometries in standard 6 m and 12 m lengths, or precision cut-to-length as required.",
-    "heroImage": "/src/assets/images/h-beam.webp",
+    "heroImage": "src/assets/images/h-beam.webp",
     "gallery": [
       {
-        "src": "/src/assets/images/h-beam.webp",
+        "src": "src/assets/images/h-beam.webp",
         "title": "Structural Steel H-Beam (Wide Flange)",
         "note": "Heavy structural H-Beams stacked in mill warehouse, manufactured to EN 10025 S235JR/S355JR and ASTM A36/A572 for load-bearing columns, bridge girders, and industrial frameworks."
       },
       {
-        "src": "/src/assets/images/i-beam.webp",
+        "src": "src/assets/images/i-beam.webp",
         "title": "Structural Steel I-Beam (Narrow Flange)",
         "note": "Hot-rolled standard structural I-Beams stacked in dispatch bay, engineered with tapered flanges conforming to EN 10025 and ASTM A36 for high bending moment resistance, roof purlins, and gantry supports."
       },
       {
-        "src": "/src/assets/images/u-channel.webp",
+        "src": "src/assets/images/u-channel.webp",
         "title": "Structural Steel U-Channel (C-Section)",
         "note": "Hot-rolled structural U-channels and C-sections stacked in mill yard, manufactured to EN 10025, EN 10279, and ASTM A36 for building purlins, wall framing, brackets, and equipment skids."
       }
@@ -715,10 +715,10 @@ export const PRODUCTS = [
     "name": "IPE / UPN",
     "shortDescription": "European standard IPE parallel flange I-beams (IPE 80–600) and UPN tapered flange channels (UPN 50–400) conforming to EN 10025.",
     "description": "European standard IPE parallel flange I-beams and UPN European channels supplied by Tianjin Decent International Trade Co., Ltd. Manufactured to precise Euronorm dimensional specifications.\n\nIPE profiles offer parallel inner and outer flange surfaces for simplified bolt connections, while UPN tapered channels provide high lateral stiffness for purlins, lintels, and equipment skids.",
-    "heroImage": "/src/assets/images/ipn-upn.webp",
+    "heroImage": "src/assets/images/ipn-upn.webp",
     "gallery": [
       {
-        "src": "/src/assets/images/ipn-upn.webp",
+        "src": "src/assets/images/ipn-upn.webp",
         "title": "European Standard IPE Beams & UPN Channels",
         "note": "European standard IPE parallel-flange I-beams and UPN European channels conforming to EN 10025, DIN 1025, and EN 10279 for structural framing, purlins, and industrial skids."
       }
@@ -789,10 +789,10 @@ export const PRODUCTS = [
     "name": "Angle Bar",
     "shortDescription": "Hot-rolled equal and unequal structural angle bars (20×20 mm to 200×200 mm) in ASTM A36, EN 10025 S275JR/S355JR, and JIS SS400.",
     "description": "Hot-rolled equal and unequal structural steel angle bars supplied by Tianjin Decent International Trade Co., Ltd. Angle bars are among the most versatile structural elements in engineering, providing essential rotational and diagonal bracing strength.\n\nManufactured with uniform leg thickness and sharp corner transitions, available in mill black, shot-blasted, or hot-dip galvanized condition.",
-    "heroImage": "/src/assets/images/angle-bar.webp",
+    "heroImage": "src/assets/images/angle-bar.webp",
     "gallery": [
       {
-        "src": "/src/assets/images/angle-bar.webp",
+        "src": "src/assets/images/angle-bar.webp",
         "title": "Hot-Rolled Structural Steel Angle Bars (L-Profile)",
         "note": "Equal and unequal structural angle bars stacked in warehouse bundles, manufactured to EN 10056, ASTM A36, and JIS G3101 for transmission towers, trusses, and structural bracing."
       }
@@ -863,10 +863,10 @@ export const PRODUCTS = [
     "name": "Square Bar",
     "shortDescription": "Hot-rolled and cold-drawn solid square steel bars across 10×10 mm to 150×150 mm in carbon and alloy structural grades.",
     "description": "Solid square carbon and alloy steel bars supplied by Tianjin Decent International Trade Co., Ltd. Manufactured by hot rolling or precision cold drawing to deliver high rigidity, dimensional stability, and uniform metallurgical grain structure.\n\nEngineered for structural framing, machinery manufacturing, architectural grating, security grills, and precision machined mechanical components.",
-    "heroImage": "/src/assets/images/square-bar.webp",
+    "heroImage": "src/assets/images/square-bar.webp",
     "gallery": [
       {
-        "src": "/src/assets/images/square-bar.webp",
+        "src": "src/assets/images/square-bar.webp",
         "title": "Solid Carbon & Alloy Steel Square Bars",
         "note": "Hot-rolled and cold-drawn solid square steel bars stacked in strapping bundles, manufactured to EN 10059, ASTM A36, and ASTM A108 for structural framing, machinery manufacturing, and security grilles."
       }
@@ -937,10 +937,10 @@ export const PRODUCTS = [
     "name": "Round Bar",
     "shortDescription": "Solid carbon and alloy structural round steel bars (Ø 10 mm to Ø 300 mm) for machining, construction, and forging.",
     "description": "Solid structural carbon and alloy round steel bars supplied by Tianjin Decent International Trade Co., Ltd. Produced via precision hot rolling, forging, or cold finishing with consistent concentricity and high surface integrity.\n\nWidely specified for machine shafts, foundation anchor bolts, pins, hydraulic cylinder rods, gears, and construction reinforcement.",
-    "heroImage": "/src/assets/images/round-bar.webp",
+    "heroImage": "src/assets/images/round-bar.webp",
     "gallery": [
       {
-        "src": "/src/assets/images/round-bar.webp",
+        "src": "src/assets/images/round-bar.webp",
         "title": "Solid Carbon & Alloy Steel Round Bars",
         "note": "Precision hot-rolled and cold-drawn solid round steel bars bundled in mill storage, manufactured to EN 10060, ASTM A29, and JIS G4051 for precision machining, anchor bolts, and forged shafts."
       }
@@ -1011,10 +1011,10 @@ export const PRODUCTS = [
     "name": "Flat Bar",
     "shortDescription": "Flat structural steel bars and plates across 3–60 mm thicknesses and 15–200 mm widths for construction, gussets, and fabrication.",
     "description": "Flat steel bars and strips (Flat Bar) supplied by Tianjin Decent International Trade Co., Ltd. Manufactured from high-tensile carbon steel featuring clean, square rolled edges and uniform thickness across the entire width.\n\nEssential for structural base plates, column stiffeners, gusset plates, architectural brackets, machine frames, and general metal fabrication.",
-    "heroImage": "/src/assets/images/flat-bar.webp",
+    "heroImage": "src/assets/images/flat-bar.webp",
     "gallery": [
       {
-        "src": "/src/assets/images/flat-bar.webp",
+        "src": "src/assets/images/flat-bar.webp",
         "title": "Hot-Rolled Structural Steel Flat Bars & Strips",
         "note": "Flat steel bars and plates bundled in dispatch bay, engineered to EN 10058, ASTM A36, and JIS G3101 for structural base plates, gussets, machinery brackets, and fabricated frameworks."
       }
@@ -1083,40 +1083,40 @@ export const PRODUCTS = [
     "name": "Hot-dip Galvanized Round Pipe",
     "shortDescription": "DN15–DN300 hot-dip galvanized round steel pipes for low-pressure fluid transportation, gas, water, fire protection, and structural framing.",
     "description": "Hot-dip galvanized steel pipe supplied by Tianjin Decent International Trade Co., Ltd. is produced by immersing cleaned carbon steel pipe into a high-temperature molten zinc bath (approx. 450°C), creating a dense, metallurgically bonded zinc-iron alloy barrier with a pure zinc outer layer.\n\nEngineered for exceptional corrosion resistance, superior impact resistance, and extended service life even in humid, coastal, or mildly corrosive atmospheric conditions. Available in standard lengths of 5.8 m, 6.0 m, 11.8 m, and 12.0 m with threaded & coupled, grooved, or plain ends.",
-    "heroImage": "/src/assets/images/hot-dip-galvanized-steel-pipe.webp",
+    "heroImage": "src/assets/images/hot-dip-galvanized-steel-pipe.webp",
     "gallery": [
       {
-        "src": "/src/assets/images/scaffold-pipe-bundles-export.webp",
+        "src": "src/assets/images/scaffold-pipe-bundles-export.webp",
         "title": "Finished HDG Scaffolding Pipe Export Packaging Bundles",
         "note": "Hexagonal export bundling with heavy-duty steel tension bands, blue identification rings, and protective end arrangements engineered for maritime container shipment."
       },
       {
-        "src": "/src/assets/images/scaffold-pipe-bs1139-marking.webp",
+        "src": "src/assets/images/scaffold-pipe-bs1139-marking.webp",
         "title": "BS 1139 / EN 39 Mill Embossed Tube Marking",
         "note": "Permanent hot-embossed mill identification (BS1139 OD 48.3MMX4.0MMX6.0M) providing full traceability to EN 10204 Type 3.1 inspection certificate."
       },
       {
-        "src": "/src/assets/images/scaffold-pipe-factory-staging.webp",
+        "src": "src/assets/images/scaffold-pipe-factory-staging.webp",
         "title": "Factory Storage Yard & Multi-Tier Stacking",
         "note": "Multi-tier factory storage of hot-dip galvanized scaffolding tubes in hexagonal strapped bundles ready for immediate global logistics dispatch."
       },
       {
-        "src": "/src/assets/images/hot-dip-galvanized-steel-pipe.webp",
+        "src": "src/assets/images/hot-dip-galvanized-steel-pipe.webp",
         "title": "Hot-dip Galvanized Round Steel Pipe Bundles",
         "note": "Hexagonal bundled hot-dip galvanized round steel pipes fitted with yellow protective end caps, engineered to ASTM A53, BS 1387, and GB/T 3091 for low-pressure fluid transportation, gas lines, fire protection, and structural framing."
       },
       {
-        "src": "/src/assets/images/hot-dip-galvanized-steel-pipe-bundles.webp",
+        "src": "src/assets/images/hot-dip-galvanized-steel-pipe-bundles.webp",
         "title": "High-Density Warehouse Stacks with Color-Coded Strapping",
         "note": "Export packaging with heavy-duty color-coded steel straps and protective end caps, stored in modern logistics bay ready for containerized global shipping."
       },
       {
-        "src": "/src/assets/images/hot-dip-galvanized-steel-pipe-plant.webp",
+        "src": "src/assets/images/hot-dip-galvanized-steel-pipe-plant.webp",
         "title": "Factory Production Line & Precision Hexagonal Stacking",
         "note": "Precision aligned hexagonal tube packages secured with reinforced tension bands on factory staging lanes for rapid quality inspection and transport dispatch."
       },
       {
-        "src": "/src/assets/images/hot-dip-galvanized-steel-pipe-outdoor.webp",
+        "src": "src/assets/images/hot-dip-galvanized-steel-pipe-outdoor.webp",
         "title": "Outdoor Yard Staging & Open-Air Weather Resistance",
         "note": "Open-air terminal staging showcasing dense hot-dip galvanized metallurgical coating providing superior atmospheric corrosion resistance and clean tube ends."
       }
@@ -1392,20 +1392,20 @@ export const PRODUCTS = [
     "name": "Black Carbon Steel Round Pipe (Self Color)",
     "shortDescription": "DN15–DN300 black carbon steel round pipes (Self Color / bare mill finish) for low-pressure fluid transportation, gas, water, fire protection, and structural framing.",
     "description": "Black carbon steel round pipe (Self Color) supplied by Tianjin Decent International Trade Co., Ltd. is produced from premium hot-rolled carbon steel strip formed into high-integrity cylindrical pipe with bare mill finish (Self Color) or protective light oiling.\n\nEngineered for exceptional mechanical strength, superior weldability, and versatile fabrication for low-pressure fluid conveyance, gas, heating, mechanical structures, and general engineering. Available in standard lengths of 5.8 m, 6.0 m, 11.8 m, and 12.0 m with plain ends, beveled ends, threaded & coupled, or roll grooved.",
-    "heroImage": "/src/assets/images/black-carbon-steel-round-pipe-bundles.webp?v=2",
+    "heroImage": "src/assets/images/black-carbon-steel-round-pipe-bundles.webp?v=2",
     "gallery": [
       {
-        "src": "/src/assets/images/black-carbon-steel-round-pipe-bundles.webp?v=2",
+        "src": "src/assets/images/black-carbon-steel-round-pipe-bundles.webp?v=2",
         "title": "Warehouse Hexagonal Stacks in Self Color Bare Finish",
         "note": "Precision bundled bare carbon steel round pipes in multi-tier warehouse storage racks, demonstrating uniform wall thicknesses and clean square-cut ends ready for immediate fabrication."
       },
       {
-        "src": "/src/assets/images/black-carbon-steel-round-pipe.webp?v=2",
+        "src": "src/assets/images/black-carbon-steel-round-pipe.webp?v=2",
         "title": "Black Carbon Steel Round Pipe (Self Color) Bundling Line",
         "note": "Automated plant packaging line showing bundled black carbon steel round pipes in bare mill finish (Self Color) secured with heavy-duty tension steel straps, ready for warehouse storage and containerized delivery."
       },
       {
-        "src": "/src/assets/images/black-carbon-steel-round-pipe-crane.webp?v=2",
+        "src": "src/assets/images/black-carbon-steel-round-pipe-crane.webp?v=2",
         "title": "Overhead Gantry Crane Handling & Bundle Staging",
         "note": "Precision overhead crane hoist transferring multiple hexagonal strapped carbon steel tube bundles across automated discharge conveyor tables."
       }
@@ -1488,15 +1488,15 @@ export const PRODUCTS = [
     "name": "Hot-dip Galvanized Rectangular Pipe",
     "shortDescription": "25x25mm–200x200mm square and 25x50mm–150x200mm rectangular hot-dip galvanized hollow sections for curtain walls, solar PV brackets, and vehicle chassis.",
     "description": "Hot-dip galvanized square and rectangular steel pipe (SHS / RHS) from Tianjin Decent International Trade Co., Ltd. is manufactured by immersing cold-formed square and rectangular structural hollow sections into a molten zinc bath after rigorous degreasing and pickling pre-treatments.\n\nThe resulting metallurgical zinc-iron alloy layer adheres firmly to the outer and inner surfaces of the tube, providing robust defense against oxygen, acid/alkali moisture, and atmospheric salt spray. Widely utilized in architectural curtain walls, photovoltaic solar ground racking, and commercial steel frameworks.",
-    "heroImage": "/src/assets/images/hot-dip-galvanized-square-rectangular-pipe.webp",
+    "heroImage": "src/assets/images/hot-dip-galvanized-square-rectangular-pipe.webp",
     "gallery": [
       {
-        "src": "/src/assets/images/hot-dip-galvanized-square-rectangular-pipe.webp",
+        "src": "src/assets/images/hot-dip-galvanized-square-rectangular-pipe.webp",
         "title": "Hot-dip Galvanized Rectangular & Square Pipe Bundles",
         "note": "Multi-tier factory bundles of hot-dip galvanized rectangular and square hollow structural tubing secured with heavy-duty color-coded lifting slings for crane loading."
       },
       {
-        "src": "/src/assets/images/hot-dip-galvanized-square-rectangular-pipe-racks.webp",
+        "src": "src/assets/images/hot-dip-galvanized-square-rectangular-pipe-racks.webp",
         "title": "High-Bay Warehouse Cantilever Racks & Precision Sections",
         "note": "Industrial high-bay warehouse racking system storing precision cold-formed hot-dip galvanized rectangular hollow sections ready for global container dispatch."
       }
@@ -1584,20 +1584,20 @@ export const PRODUCTS = [
     "name": "Black Carbon Steel Rectangular Pipe (Self Color)",
     "shortDescription": "25x25mm–400x400mm square and 25x40mm–300x500mm rectangular black carbon steel hollow sections (Self Color / bare mill) for steel structures, cranes, machine frames, and PEB buildings.",
     "description": "Black carbon steel square and rectangular steel pipe (SHS / RHS, Self Color) from Tianjin Decent International Trade Co., Ltd. is produced by cold-forming continuous high-grade carbon steel strip into rectangular or square cross-sections with bare mill finish (Self Color) or protective light oiling.\n\nDelivers high strength-to-weight ratio, crisp 90-degree corner radii, flat mating faces, and high torsional resistance. Readily cut, drilled, punched, and welded for modern architectural structural steelwork, heavy crane jibs, and equipment frameworks.",
-    "heroImage": "/src/assets/images/black-carbon-steel-square-rectangular-pipe.webp",
+    "heroImage": "src/assets/images/black-carbon-steel-square-rectangular-pipe.webp",
     "gallery": [
       {
-        "src": "/src/assets/images/black-carbon-steel-square-rectangular-pipe.webp",
+        "src": "src/assets/images/black-carbon-steel-square-rectangular-pipe.webp",
         "title": "Black Carbon Steel Rectangular & Square Pipe Stacks",
         "note": "Multi-tier strapped packages of black carbon steel rectangular and square hollow sections in bare mill Self Color finish on plant transport skids."
       },
       {
-        "src": "/src/assets/images/black-carbon-steel-square-rectangular-pipe-stacks.webp",
+        "src": "src/assets/images/black-carbon-steel-square-rectangular-pipe-stacks.webp",
         "title": "Precision Structural Hollow Sections High-Density Storage",
         "note": "High-density warehouse storage array of square and rectangular hollow structural steel tubing featuring sharp 90-degree corner radii and uniform wall thicknesses."
       },
       {
-        "src": "/src/assets/images/black-carbon-steel-square-rectangular-pipe-storage.webp",
+        "src": "src/assets/images/black-carbon-steel-square-rectangular-pipe-storage.webp",
         "title": "Heavy-Duty Cantilever Racking & Tube Logistics Bay",
         "note": "Reinforced structural storage racking supporting heavy bundles of black carbon steel hollow sections ready for container loading and ocean shipment."
       }
@@ -1687,20 +1687,20 @@ export const PRODUCTS = [
     "name": "Seamless Pipes",
     "shortDescription": "Heavy-wall and standard API/GB seamless steel pipes for fluid, gas, oil transmission, boiler tubes, and structural columns.",
     "description": "Seamless pipes supplied by Tianjin Decent International Trade Co., Ltd. are manufactured without welded seams for high pressure containment, uniform circumferential strength, and dependable structural durability. Conforming to rigorous API and GB standards for fluid, gas, and oil transport as well as heavy civil structural columns.\n\nAvailable in standard lengths of 6 m, 6.4 m, and 12 m with wall thickness ratings from Schedule 40 (sch40) up to Schedule 120 (sch120). Surface options include hot-rolled black finish or anti-corrosion black galvanized coating with beveled or plain ends fitted with protective end caps.",
-    "heroImage": "/src/assets/images/seamless-steel-pipes.webp",
+    "heroImage": "src/assets/images/seamless-steel-pipes.webp",
     "gallery": [
       {
-        "src": "/src/assets/images/seamless-steel-pipes.webp",
+        "src": "src/assets/images/seamless-steel-pipes.webp",
         "title": "Heavy-Wall Seamless Steel Pipes in Warehouse Staging",
         "note": "Precision heavy-wall seamless carbon steel pipes engineered for high-pressure fluid conveyance, boiler pipelines, and structural applications with clean square-cut ends and heavy strapping."
       },
       {
-        "src": "/src/assets/images/seamless-steel-pipes-bundles.webp",
+        "src": "src/assets/images/seamless-steel-pipes-bundles.webp",
         "title": "Precision Bundled Seamless Pipes with Blue Protective End Caps",
         "note": "High-density cantilever warehouse storage of export-grade black seamless steel pipes fitted with durable blue protective end caps and heavy-duty strapping."
       },
       {
-        "src": "/src/assets/images/seamless-steel-pipes-plant.webp",
+        "src": "src/assets/images/seamless-steel-pipes-plant.webp",
         "title": "Factory Logistics Bay & Pipe Elbow Fittings",
         "note": "Large-diameter seamless carbon steel pipelines stacked with protective end closures alongside matching forged pipe bends and elbows ready for global industrial delivery."
       }
@@ -1790,10 +1790,10 @@ export const PRODUCTS = [
     "name": "Coated Composite Steel Pipe",
     "shortDescription": "DN15–DN2000 internal and external plastic-coated (Epoxy / PE) composite steel pipes for fire protection water, municipal supply, and chemical fluids.",
     "description": "Plastic-coated composite steel pipe supplied by Tianjin Decent International Trade Co., Ltd. marries the mechanical strength, high pressure containment, and rigid structural integrity of steel pipe with the superior anti-corrosion, anti-scaling, and friction-reducing properties of advanced polymers.\n\nProduced by preheating the steel pipe and electrostatically fusing thermosetting Epoxy Resin (EP) or thermoplastic Polyethylene (PE) onto internal and external surfaces. Widely recognized as the premier solution for fire sprinkler systems, aggressive chemical fluid transmission, and potable water networks.",
-    "heroImage": "/src/assets/images/plastic-coated-composite-steel-pipe.jpg",
+    "heroImage": "src/assets/images/plastic-coated-composite-steel-pipe.jpg",
     "gallery": [
       {
-        "src": "/src/assets/images/plastic-coated-composite-steel-pipe.jpg",
+        "src": "src/assets/images/plastic-coated-composite-steel-pipe.jpg",
         "title": "Red Epoxy Coated Firefighting & Water Composite Steel Pipes",
         "note": "Internal and external epoxy/PE coated steel pipes featuring groove and flange ends for high-reliability fire protection and municipal water supply systems."
       }
@@ -1882,15 +1882,15 @@ export const PRODUCTS = [
     "name": "Galvanized Seamless Steel Pipe",
     "shortDescription": "DN22–DN325 hot-dip galvanized seamless carbon steel pipe for petrochemical pipelines, high-voltage power stations, bridges, and building structures.",
     "description": "Galvanized seamless steel pipe supplied by Tianjin Decent International Trade Co., Ltd. is manufactured from solid hot-rolled or cold-drawn carbon steel billets without longitudinal or spiral welds, followed by immersion in a precision hot-dip zinc galvanization bath.\n\nCombines the flawless burst strength and high pressure integrity of seamless tubing with the sacrificial atmospheric protection of hot-dip zinc. Extensively specified in high-voltage substations, petrochemical transmission, and heavy load-bearing structural columns.",
-    "heroImage": "/src/assets/images/galvanized-seamless-steel-pipe.jpg",
+    "heroImage": "src/assets/images/galvanized-seamless-steel-pipe.jpg",
     "gallery": [
       {
-        "src": "/src/assets/images/galvanized-seamless-steel-pipe.jpg",
+        "src": "src/assets/images/galvanized-seamless-steel-pipe.jpg",
         "title": "Galvanized Seamless Steel Pipe Bundles & Stacks",
         "note": "DN22–DN325 heavy hot-dip galvanized seamless carbon steel pipe inventory stacked for petrochemical, structural, and infrastructure projects."
       },
       {
-        "src": "/src/assets/images/hot-dip-galvanized-steel-pipe.jpg",
+        "src": "src/assets/images/hot-dip-galvanized-steel-pipe.jpg",
         "title": "Precision Zinc Coating & Clean Surface Execution",
         "note": "Evenly dipped 55–100 µm sacrificial zinc coating providing comprehensive internal and external protection against corrosion."
       }
@@ -1979,10 +1979,10 @@ export const PRODUCTS = [
     "name": "Spiral Seam Submerged Arc Welded Pipe (SSAW)",
     "shortDescription": "φ219–2020 mm double-sided submerged arc welded spiral steel pipes for long-distance oil/gas pipelines, urban water transmission, and foundation piling.",
     "description": "Spiral seam double-sided submerged arc welded steel pipe (SSAW / HSAW) from Tianjin Decent International Trade Co., Ltd. is continuously manufactured by spirally forming hot-rolled carbon steel strip coils into wide-diameter cylinders, simultaneously welding both the interior and exterior seams using automated submerged arc welding (SAW).\n\nAllows efficient production of large diameter pipes (from 219 mm up to 2,020 mm) with exceptional hoop strength, uniform wall thickness, and precise roundness. Widely deployed in national oil and gas cross-country trunklines, urban water grids, and deep-foundation piling.",
-    "heroImage": "/src/assets/images/spiral-submerged-arc-welded-steel-pipe.jpg",
+    "heroImage": "src/assets/images/spiral-submerged-arc-welded-steel-pipe.jpg",
     "gallery": [
       {
-        "src": "/src/assets/images/spiral-submerged-arc-welded-steel-pipe.jpg",
+        "src": "src/assets/images/spiral-submerged-arc-welded-steel-pipe.jpg",
         "title": "Spiral Seam Submerged Arc Welded Pipe Yard Storage",
         "note": "Large diameter φ219–2020 mm SSAW pipes with external spiral weld seams engineered for cross-country pipelines and heavy structural piling."
       }
@@ -2071,55 +2071,55 @@ export const PRODUCTS = [
     "name": "Ring Lock Scaffolding",
     "shortDescription": "Modular steel scaffolding system featuring 8-hole rosette ring connections and captive wedge locking pins for multi-directional access and complex structures.",
     "description": "Ring Lock / Pin Lock scaffolding is a modular steel scaffolding system used for access, working platforms, shoring support, and temporary structures in construction and industrial projects worldwide.\n\nEngineered with vertical standards fitted with 8-hole rosette/ring connection plates at 500 mm intervals and cast ledger ends with captive wedge locking pins. The rosette features 8 connection points (4 small holes for 90° right angles and 4 large holes for variable diagonal bracing angles), offering unlimited flexibility for curved structures, tanks, complex industrial geometry, and heavy falsework.",
-    "heroImage": "/src/assets/images/ringlock-scaffolding.jpg",
+    "heroImage": "src/assets/images/ringlock-scaffolding.jpg",
     "gallery": [
       {
-        "src": "/src/assets/images/ringlock-scaffolding.jpg",
+        "src": "src/assets/images/ringlock-scaffolding.jpg",
         "title": "Ring Lock Modular Scaffolding System",
         "note": "Complete heavy-duty modular Ring Lock scaffolding configuration showing multi-directional rosette standards, horizontal ledgers, diagonal braces, and integrated access decks for industrial and commercial structures."
       },
       {
-        "src": "/src/assets/images/hero-scaffolding.jpg",
+        "src": "src/assets/images/hero-scaffolding.jpg",
         "title": "Industrial Facade & Refinery Modular Matrix",
         "note": "Multi-tier heavy access and shoring scaffold installation demonstrating high load-bearing capacity, rigid node stability, and adaptability to complex industrial architectural geometries."
       },
       {
-        "src": "/src/assets/images/ringlock-rosette-node-base-collar.jpg",
+        "src": "src/assets/images/ringlock-rosette-node-base-collar.jpg",
         "title": "Ring Lock Rosette Locking Node & Base Collar Assembly",
         "note": "Precision-manufactured 8-way rosette connection ring welded to vertical standard base collar (48.3 mm OD). Demonstrates cast ledger heads and diagonal brace swivel blades secured by captive wedge locking pins driven into the rosette plate, seated over an adjustable screw jack base."
       },
       {
-        "src": "/src/assets/images/ringlock-rosette-wedge-connection.jpg",
+        "src": "src/assets/images/ringlock-rosette-wedge-connection.jpg",
         "title": "Ring Lock Rosette Node & Captive Wedge Connection Detail",
         "note": "Precision close-up of the 8-hole rosette connector ring with forged captive wedge pins locking horizontal ledger ends and diagonal brace clamps into place for bolt-free structural rigidity."
       },
       {
-        "src": "/src/assets/images/ringlock-base-collar.jpg",
+        "src": "src/assets/images/ringlock-base-collar.jpg",
         "title": "Ring Lock Base Collar (Foundation Rosette Member)",
         "note": "Heavy-duty hot-dip galvanized base collar component (48.3 mm OD) engineered with a precision welded 8-hole rosette ring and upper spigot connection. Slides directly over the leveling base screw jack stem to establish the lowest ledger and diagonal bracing tier."
       },
       {
-        "src": "/src/assets/images/ringlock-standard-post.jpg",
+        "src": "src/assets/images/ringlock-standard-post.jpg",
         "title": "Ring Lock Post / Vertical Standard Modular Heights",
         "note": "Precision engineered vertical standards (48.3 mm OD) fitted with 8-hole connection rosette rings spaced at exact 500 mm intervals. Standard modular heights include 0.5 m (1 ring), 1.0 m (2 rings), 1.5 m (3 rings), 2.0 m (4 rings), and 3.0 m (6 rings) with integral top spigot pins."
       },
       {
-        "src": "/src/assets/images/ringlock-horizontal-ledger.jpg",
+        "src": "src/assets/images/ringlock-horizontal-ledger.jpg",
         "title": "Ring Lock Horizontal (Ledger Member)",
         "note": "Horizontal structural members manufactured from 48.3 mm OD high-strength steel tubing with cast ledger head ends and captive drop-forged wedge locking pins, engineered to lock into 90° rosette holes for rigid bay framing and guardrail protection."
       },
       {
-        "src": "/src/assets/images/ringlock-diagonal-brace.jpg",
+        "src": "src/assets/images/ringlock-diagonal-brace.jpg",
         "title": "Ring Lock Diagonal (Triangulation Bracing Member)",
         "note": "High-tensile tubular diagonal brace with forged pivot rivet and cast swivel wedge clamp head designed to lock into the large rosette ring apertures, ensuring complete lateral stability and sway resistance under severe wind and dynamic loads."
       },
       {
-        "src": "/src/assets/images/scaffold-base-jack.jpg",
+        "src": "src/assets/images/scaffold-base-jack.jpg",
         "title": "Adjustable Leveling Base Screw Jack & Plate",
         "note": "Heavy-duty solid/hollow threaded jack stem with cast wing nut and pressed steel base plate providing rigid foundation leveling for Ring Lock standard uprights on uneven terrain."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-plank.jpg",
+        "src": "src/assets/images/scaffold-steel-plank.jpg",
         "title": "Perforated Anti-Slip Steel Working Planks",
         "note": "Safety-embossed galvanized steel deck planks with integrated security hooks designed to latch securely over standard 48.3 mm Ring Lock horizontal ledgers."
       }
@@ -2127,7 +2127,7 @@ export const PRODUCTS = [
     "accessories": [
       {
         "name": "Ring Lock Post / Vertical Standard",
-        "image": "/src/assets/images/ringlock-standard-post.jpg",
+        "image": "src/assets/images/ringlock-standard-post.jpg",
         "sizes": "0.5 m (1 Ring) / 1.0 m (2 Rings) / 1.5 m (3 Rings) / 2.0 m (4 Rings) / 3.0 m (6 Rings)",
         "sizeList": [
           "0.5 m (1 Ring)",
@@ -2140,7 +2140,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Ring Lock Horizontal",
-        "image": "/src/assets/images/ringlock-horizontal-ledger.jpg",
+        "image": "src/assets/images/ringlock-horizontal-ledger.jpg",
         "sizes": "0.73 m / 1.09 m / 1.40 m / 1.57 m / 2.07 m / 2.57 m / 3.07 m",
         "sizeList": [
           "0.73 m",
@@ -2155,7 +2155,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Ring Lock Diagonal",
-        "image": "/src/assets/images/ringlock-diagonal-brace.jpg",
+        "image": "src/assets/images/ringlock-diagonal-brace.jpg",
         "sizes": "0.73 × 2.0 m / 1.09 × 2.0 m / 1.40 × 2.0 m / 1.57 × 2.0 m / 2.07 × 2.0 m / 2.57 × 2.0 m / 3.07 × 2.0 m",
         "sizeList": [
           "0.73 × 2.0 m",
@@ -2170,7 +2170,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Ring Lock Base Collar",
-        "image": "/src/assets/images/ringlock-base-collar.jpg",
+        "image": "src/assets/images/ringlock-base-collar.jpg",
         "sizes": "240 mm / 300 mm / 430 mm / 500 mm",
         "sizeList": [
           "240 mm",
@@ -2182,7 +2182,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Adjustable Base Screw Jack & Plate",
-        "image": "/src/assets/images/scaffold-base-jack.jpg",
+        "image": "src/assets/images/scaffold-base-jack.jpg",
         "sizes": "Ø 38 × 600 mm (Hollow/Solid) / Ø 38 × 750 mm / 150 × 150 × 6 mm Base Plate",
         "sizeList": [
           "Ø 38 × 600 mm Jack",
@@ -2288,70 +2288,70 @@ export const PRODUCTS = [
     "name": "Cuplock",
     "shortDescription": "Modular steel scaffolding system featuring vertical standards with cup-and-wedge locking mechanism for rapid assembly.",
     "description": "The Cuplock scaffolding system consists of vertical standards with cup-and-ledger blade locking nodes at regular intervals, typically 500 mm apart. Forged ledger and transom blades are secured into the cups using a wedge driven by a single hammer blow.\n\nEach node can connect up to four horizontal members, providing fast erection and dismantling, rigid and stable connections, and high load-bearing capacity without loose bolts, nuts, or threaded fittings.",
-    "heroImage": "/src/assets/images/cuplock-facade-construction.jpg",
+    "heroImage": "src/assets/images/cuplock-facade-construction.jpg",
     "gallery": [
       {
-        "src": "/src/assets/images/cuplock-facade-construction.jpg",
+        "src": "src/assets/images/cuplock-facade-construction.jpg",
         "title": "Infrastructure & External Facade Scaffold Matrix",
         "note": "Large-scale high-rise and bridge pier facade scaffolding structure providing safe multi-level working platforms, rigid structural triangulation, and high load capacity."
       },
       {
-        "src": "/src/assets/images/cuplock-shoring-application.jpg",
+        "src": "src/assets/images/cuplock-shoring-application.jpg",
         "title": "Civil Falsework & Heavy Slab Shoring",
         "note": "Multi-tier Cuplock grid configuration with high-capacity vertical standards and U-head screw jacks supporting primary timber formwork beams for concrete slab construction."
       },
       {
-        "src": "/src/assets/images/cuplock-assembly-guide.jpg",
+        "src": "src/assets/images/cuplock-assembly-guide.jpg",
         "title": "4-Step Erection & Node Locking Sequence",
         "note": "Fast 4-step assembly: (1) Slide top cup up; (2) Insert up to 4 forged ledger blades into bottom cup; (3) Lower top cup over blades; (4) Secure captive wedge tight with a hammer blow for rigid, bolt-free locking."
       },
       {
-        "src": "/src/assets/images/cuplock-modular-bay-structure.jpg",
+        "src": "src/assets/images/cuplock-modular-bay-structure.jpg",
         "title": "Assembled Modular 4-Leg Cuplock Bay Tower",
         "note": "Free-standing 4-leg Cuplock scaffolding bay assembly showing adjustable base screw jacks, vertical standard posts with welded cup nodes at 500 mm spacing, horizontal perimeter ledgers, and top spigot connections."
       },
       {
-        "src": "/src/assets/images/cuplock-standard-post.jpg",
+        "src": "src/assets/images/cuplock-standard-post.jpg",
         "title": "Cuplock Standard / Vertical Post (Modular Sizes)",
         "note": "Primary vertical load-bearing members (48.3 mm OD) equipped with fixed bottom cups and captive sliding top cups welded at 500 mm intervals, featuring integral spigot ends across 0.5 m, 1.0 m, 1.5 m, 2.0 m, 2.5 m, and 3.0 m lengths."
       },
       {
-        "src": "/src/assets/images/cuplock-ledger.jpg",
+        "src": "src/assets/images/cuplock-ledger.jpg",
         "title": "Cuplock Horizontal Ledger (Forged Blade Member)",
         "note": "Horizontal structural member manufactured from 48.3 mm high-strength steel tubing with drop-forged solid blade ends welded at both extremities, engineered to seat securely into bottom cups."
       },
       {
-        "src": "/src/assets/images/cuplock-intermediate-transom.jpg",
+        "src": "src/assets/images/cuplock-intermediate-transom.jpg",
         "title": "Cuplock Intermediate Transom (Board Span Support)",
         "note": "Intermediate board-bearing member with downward-facing channel jaws engineered to hook securely across parallel horizontal ledgers, providing intermediate span support for scaffold boards without requiring a cup node."
       },
       {
-        "src": "/src/assets/images/cuplock-diagonal-brace.jpg",
+        "src": "src/assets/images/cuplock-diagonal-brace.jpg",
         "title": "Cuplock Diagonal Brace (Face & Lateral Triangulation)",
         "note": "Structural triangulation bracing member manufactured from 48.3 mm high-strength steel tubing with pivoting swivel blade ends, engineered to lock into bottom cups to resist lateral wind and seismic sway loads."
       },
       {
-        "src": "/src/assets/images/cuplock-spigot-pin.jpg",
+        "src": "src/assets/images/cuplock-spigot-pin.jpg",
         "title": "Cuplock Spigot Pin / Connector (Standard Joint Pin)",
         "note": "Heavy-duty internal spigot connector (38 mm OD) for vertical standard-to-standard alignment. Engineered with high-strength structural carbon steel and pre-drilled retention bolt/pin holes to secure vertical joints against dynamic crane lifting and tensile uplift forces."
       },
       {
-        "src": "/src/assets/images/cuplock-base-plate.jpg",
+        "src": "src/assets/images/cuplock-base-plate.jpg",
         "title": "Cuplock Spigot Base Plate (Foundation Footing)",
         "note": "Heavy-duty foundation base plate (150 × 150 mm) with welded central spigot stem (38 mm OD) engineered to seat and locate the bottom of 48.3 mm Cuplock vertical standards on firm ground, concrete slabs, or timber soleplates. Features 4 corner nailing/anchoring holes."
       },
       {
-        "src": "/src/assets/images/cuplock-locking-node-closeup.jpg",
+        "src": "src/assets/images/cuplock-locking-node-closeup.jpg",
         "title": "Cuplock Node Precision Macro Close-Up",
         "note": "Precision manufactured 4-way Cuplock locking node showing ductile cast iron top cup, drop-forged ledger blade ends seated into bottom cup, and continuous circumferential seam welds."
       },
       {
-        "src": "/src/assets/images/cuplock-component-breakdown.png",
+        "src": "src/assets/images/cuplock-component-breakdown.png",
         "title": "Component Nomenclature & Hardware Architecture",
         "note": "Detailed view of ductile cast iron Top Cup, drop-forged Ledger Blades, welded Bottom Cup, 4-way Cuplock node connection, tubular standards, horizontal ledgers, transoms, and heavy-duty screw jack base."
       },
       {
-        "src": "/src/assets/images/cuplock-system-components-guide.png",
+        "src": "src/assets/images/cuplock-system-components-guide.png",
         "title": "Cuplock System Components Overview",
         "note": "Complete modular assembly: Base Jack, Ledgers, Perforated Steel Planks, Top-Cup & Bottom-Cup node, U-Head Jack, Intermediate Transom, and Vertical Standards with 500 mm cup intervals."
       }
@@ -2409,7 +2409,7 @@ export const PRODUCTS = [
     "accessories": [
       {
         "name": "Standard / Vertical Post",
-        "image": "/src/assets/images/cuplock-standard-post.jpg",
+        "image": "src/assets/images/cuplock-standard-post.jpg",
         "sizes": "0.5 m / 1.0 m / 1.5 m / 2.0 m / 2.5 m / 3.0 m",
         "sizeList": [
           "0.5 m",
@@ -2423,7 +2423,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Ledger / Transom",
-        "image": "/src/assets/images/cuplock-ledger.jpg",
+        "image": "src/assets/images/cuplock-ledger.jpg",
         "sizes": "0.60 m / 0.9 m / 1.0 m / 1.2 m / 1.3 m / 1.5 m / 1.6 m / 1.8 m / 2.0 m / 2.5 m",
         "sizeList": [
           "0.60 m",
@@ -2441,7 +2441,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Intermediate Transom",
-        "image": "/src/assets/images/cuplock-intermediate-transom.jpg",
+        "image": "src/assets/images/cuplock-intermediate-transom.jpg",
         "sizes": "1.2 m / 1.3 m / 1.5 m / 1.6 m / 1.8 m / 2.0 m / 2.5 m",
         "sizeList": [
           "1.2 m",
@@ -2456,7 +2456,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Diagonal Brace",
-        "image": "/src/assets/images/cuplock-diagonal-brace.jpg",
+        "image": "src/assets/images/cuplock-diagonal-brace.jpg",
         "sizes": "1.0 m × 2.0 m / 1.2 m × 2.0 m / 1.5 m × 2.0 m / 1.8 m × 2.0 m / 2.0 m × 2.0 m / 2.5 m × 2.0 m",
         "sizeList": [
           "1.0 m × 2.0 m",
@@ -2470,7 +2470,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Spigot Pin / Connector",
-        "image": "/src/assets/images/cuplock-spigot-pin.jpg",
+        "image": "src/assets/images/cuplock-spigot-pin.jpg",
         "sizes": "150 mm (Loose Spigot) / 300 mm (Bolted Connector) / 500 mm (Fixed Joint Pin)",
         "sizeList": [
           "150 mm (Loose Spigot)",
@@ -2481,7 +2481,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Base Plate",
-        "image": "/src/assets/images/cuplock-base-plate.jpg",
+        "image": "src/assets/images/cuplock-base-plate.jpg",
         "sizes": "150 × 150 × 5 mm (Standard) / 150 × 150 × 6 mm (Heavy-Duty) / 150 × 150 × 8 mm (High-Load)",
         "sizeList": [
           "150 × 150 × 5 mm (Standard)",
@@ -2535,55 +2535,55 @@ export const PRODUCTS = [
     "name": "Kwikstage",
     "shortDescription": "Heavy-duty modular system scaffolding featuring captive wedge cluster connections and 48.3 mm high-yield standards.",
     "description": "Kwikstage is an established modular system scaffolding widely utilized in construction, industrial maintenance, and commercial access. Characterized by vertical standards with pressed steel 'V' pressings welded at 495 mm intervals and captive wedge fixing pins on ledgers and transoms.\n\nProviding rigid, self-aligning 90-degree orthogonal connections without loose fittings or threaded couplers. Fully compatible with non-slip steel planks, staircase towers, and heavy shoring applications.",
-    "heroImage": "/src/assets/images/kwikstage-facade-scaffold-system.jpg",
+    "heroImage": "src/assets/images/kwikstage-facade-scaffold-system.jpg",
     "gallery": [
       {
-        "src": "/src/assets/images/kwikstage-facade-scaffold-system.jpg",
+        "src": "src/assets/images/kwikstage-facade-scaffold-system.jpg",
         "title": "Kwikstage Modular Facade & High-Rise Access Structure",
         "note": "Multi-tier galvanized Kwikstage scaffolding installation on commercial building facade showing captive 'V' wedge connections, horizontal ledgers, guardrails, and non-slip steel platforms."
       },
       {
-        "src": "/src/assets/images/kwikstage-v-pressing-wedge-node.jpg",
+        "src": "src/assets/images/kwikstage-v-pressing-wedge-node.jpg",
         "title": "Kwikstage 'V' Pressing Captive Wedge Node Detail",
         "note": "Close-up of hot-dip galvanized standard post featuring welded 'V' pressing socket with captive drop-forged wedge pin securely locking horizontal ledger tube."
       },
       {
-        "src": "/src/assets/images/kwikstage-galvanized-standards.jpg",
+        "src": "src/assets/images/kwikstage-galvanized-standards.jpg",
         "title": "Hot-Dip Galvanized Kwikstage Standards Factory Stillage Bundles",
         "note": "Precision-manufactured vertical standards with welded 'V' pressings at 495 mm intervals in heavy factory stillage bundles, hot-dip galvanized to AS/NZS 1576."
       },
       {
-        "src": "/src/assets/images/kwikstage-4way-node-connection.jpg",
+        "src": "src/assets/images/kwikstage-4way-node-connection.jpg",
         "title": "4-Way Modular Node Connection & Spigot Footing",
         "note": "Precision 4-way 90-degree orthogonal node connection demonstrating galvanized standards with welded 'V' pressings, ledgers, and transoms secured by captive wedge locking pins."
       },
       {
-        "src": "/src/assets/images/kwikstage-base-jack-node.jpg",
+        "src": "src/assets/images/kwikstage-base-jack-node.jpg",
         "title": "Adjustable Leveling Base Screw Jack & Standard Foundation Node",
         "note": "Heavy-duty Acme threaded leveling base screw jack supporting Kwikstage vertical standard post and lowest horizontal ledger tier on concrete ground footing."
       },
       {
-        "src": "/src/assets/images/kwikstage-galvanized-standards-v-pressings.jpg",
+        "src": "src/assets/images/kwikstage-galvanized-standards-v-pressings.jpg",
         "title": "Galvanized Kwikstage Standards with Welded 'V' Pressings",
         "note": "Close-up of hot-dip galvanized Kwikstage vertical standards showing precision-welded 'V' pressing clusters and integral spigot connections conforming to AS/NZS 1576."
       },
       {
-        "src": "/src/assets/images/kwikstage-system-components.jpg",
+        "src": "src/assets/images/kwikstage-system-components.jpg",
         "title": "Kwikstage Exploded System Architecture & Component Diagram",
         "note": "Complete modular assembly breakdown: Standard upright with welded 'V' pressings, Base Jack, Spigot Connector, Ledgers with captive wedge pins, Diagonal brace, Toe Board, Toe Board Clip, and Steel hook-on plank."
       },
       {
-        "src": "/src/assets/images/kwikstage-horizontal-ledgers.jpg",
+        "src": "src/assets/images/kwikstage-horizontal-ledgers.jpg",
         "title": "Kwikstage Horizontal Ledgers Modular Range",
         "note": "High-yield tubular steel ledgers (48.3 mm OD × 3.2 mm) featuring captive drop-forged wedge fixing blade ends across modular lengths from 0.5 m to 3.0 m."
       },
       {
-        "src": "/src/assets/images/kwikstage-wedge-lock-detail.jpg",
+        "src": "src/assets/images/kwikstage-wedge-lock-detail.jpg",
         "title": "Captive Drop-Forged Wedge Node Connection Detail",
         "note": "Heavy-duty drop-forged captive wedge pin welded to ledger ends, engineered to lock securely into vertical standard 'V' pressings with a single hammer blow for rigid orthogonal framing."
       },
       {
-        "src": "/src/assets/images/kwikstage-warehouse-stillage-stacks.jpg",
+        "src": "src/assets/images/kwikstage-warehouse-stillage-stacks.jpg",
         "title": "Hot-Dip Galvanized Kwikstage Factory Stillage Stacks",
         "note": "Factory warehouse stillage storage of hot-dip galvanized Kwikstage vertical standards and modular components bundled for international export shipping."
       }
@@ -2743,7 +2743,7 @@ export const PRODUCTS = [
     "accessories": [
       {
         "name": "Kwikstage Standard / Vertical Post",
-        "image": "/src/assets/images/kwikstage-galvanized-standards.jpg",
+        "image": "src/assets/images/kwikstage-galvanized-standards.jpg",
         "sizes": "0.5 m / 1.0 m / 1.5 m / 2.0 m / 2.5 m / 3.0 m",
         "sizeList": [
           "0.5 m",
@@ -2757,7 +2757,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Kwikstage Ledger / Horizontal Member",
-        "image": "/src/assets/images/kwikstage-horizontal-ledgers.jpg",
+        "image": "src/assets/images/kwikstage-horizontal-ledgers.jpg",
         "sizes": "0.5 m / 0.7 m / 0.8 m / 1.0 m / 1.2 m / 1.8 m / 2.4 m / 3.0 m",
         "sizeList": [
           "0.5 m",
@@ -2773,7 +2773,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Kwikstage Modular Aluminium Stairway Unit",
-        "image": "/src/assets/images/kwikstage-stair-tower-assembly.jpg",
+        "image": "src/assets/images/kwikstage-stair-tower-assembly.jpg",
         "sizes": "1.5 m Lift / 2.0 m Lift Modular Stair Flight",
         "sizeList": [
           "1.5 m Lift",
@@ -2783,7 +2783,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Kwikstage Leveling Base Jack & Plate",
-        "image": "/src/assets/images/kwikstage-base-jack-node.jpg",
+        "image": "src/assets/images/kwikstage-base-jack-node.jpg",
         "sizes": "Ø 38 × 600 mm / Ø 38 × 750 mm Jack Stem / 150 × 150 mm Base Plate",
         "sizeList": [
           "Ø 38 × 600 mm Jack",
@@ -2831,50 +2831,50 @@ export const PRODUCTS = [
     "name": "Steel prop/shoring",
     "shortDescription": "Telescopic adjustable steel shoring props with rolled Acme threaded collar and forged G-pin across 0.69 m to 4.87 m heights.",
     "description": "Adjustable Steel Props (Acrow Props) supplied by Tianjin Decent International Trade Co., Ltd. are heavy-duty telescopic shoring devices designed to support vertical loads during concrete formwork pouring, slab falsework, and temporary structural propping.\n\nFabricated with precision high-frequency welded steel inner (40 / 48.3 / 60 mm OD) and outer (48 / 56 / 60 / 89 mm OD) tubes, equipped with a forged ductile iron collar nut with dual handles and high-tensile G-pin for micro-level height adjustments. Conforming to EN 1065 Class A through E and BS 4074.",
-    "heroImage": "/src/assets/images/scaffold-steel-prop-construction.jpg",
+    "heroImage": "src/assets/images/scaffold-steel-prop-construction.jpg",
     "gallery": [
       {
-        "src": "/src/assets/images/scaffold-steel-prop-construction.jpg",
+        "src": "src/assets/images/scaffold-steel-prop-construction.jpg",
         "title": "Cast-in-Place Concrete Slab & Beam Shoring Installation",
         "note": "Multi-row heavy-duty steel prop grid installation providing high axial vertical load capacity under concrete floor slabs and structural beams on an active commercial building construction jobsite."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-prop-finishes.jpg",
+        "src": "src/assets/images/scaffold-steel-prop-finishes.jpg",
         "title": "Telescopic Steel Prop Model Range & Surface Finishes",
         "note": "Comprehensive model lineup of light, medium, and heavy-duty telescopic steel props in painted red, powder-coated blue, electro-galvanized, and hot-dip galvanized finishes with folding tripod and U-head fork options."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-prop-table-shoring.jpg",
+        "src": "src/assets/images/scaffold-steel-prop-table-shoring.jpg",
         "title": "Modular Slab Falsework Table Shoring Assembly",
         "note": "Engineered concrete slab formwork table framework supported by blue telescopic steel props with folding tripod stabilization bases and horizontal ledger tie bracing."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-prop-formwork.jpg",
+        "src": "src/assets/images/scaffold-steel-prop-formwork.jpg",
         "title": "Slab Falsework & H20 Formwork Shoring System",
         "note": "Telescopic steel props integrated with folding tripods, fine-tuning collar handles, and 4-way fork heads supporting primary H20 timber formwork beams and formwork table shuttering for concrete slab construction."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-prop-components.jpg",
+        "src": "src/assets/images/scaffold-steel-prop-components.jpg",
         "title": "Telescopic Steel Prop Components & Hardware Breakdown",
         "note": "Complete modular hardware architecture: inner/outer tubes, cold-rolled Acme threaded sleeve, ductile collar nut with dual spin handles, high-tensile G-pin with retention wire, square & flower base plates, 4-way fork head, and folding tripod."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-prop-painted-bundles.jpg",
+        "src": "src/assets/images/scaffold-steel-prop-painted-bundles.jpg",
         "title": "Painted Heavy-Duty Shoring Props Export Bundles",
         "note": "Industrial export strapped bundles of painted red telescopic shoring props with welded square base plates and cast collar nuts ready for container freight."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-prop-galvanized-bundles.jpg",
+        "src": "src/assets/images/scaffold-steel-prop-galvanized-bundles.jpg",
         "title": "Hot-Dip Galvanized Steel Props Stillage & Bundle Packs",
         "note": "Dense export packaging of hot-dip galvanized steel props with flower base plates, securely strapped with heavy steel bands for international maritime shipping."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-prop-hardware-breakdown.png",
+        "src": "src/assets/images/scaffold-steel-prop-hardware-breakdown.png",
         "title": "Steel Prop Components & Hardware Breakdown",
         "note": "Full modular hardware architecture: telescopic inner/outer tubes, square and flower base plates, 4-way U-head fork brackets, wire locking pins, and rapid-spin adjustment collar nuts."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-prop-model-lineup.jpg",
+        "src": "src/assets/images/scaffold-steel-prop-model-lineup.jpg",
         "title": "Telescopic Steel Prop Model Lineup & Locking Assemblies",
         "note": "Heavy-duty and light-duty telescopic steel props in painted, powder-coated, and hot-dip galvanized finishes featuring ductile iron dual-handle collar nuts, quick-spin sleeves, and high-tensile G-pins."
       }
@@ -3036,7 +3036,7 @@ export const PRODUCTS = [
     "accessories": [
       {
         "name": "Steel Prop Components & Shoring Hardware Set",
-        "image": "/src/assets/images/scaffold-steel-prop-hardware-breakdown.png",
+        "image": "src/assets/images/scaffold-steel-prop-hardware-breakdown.png",
         "sizes": "120×120 mm / 150×150 mm Base Plates / 4-Way U-Head / Ø12-14 mm G-Pins / Collar Nuts",
         "sizeList": [
           "Square & Flower Base Plates",
@@ -3048,7 +3048,7 @@ export const PRODUCTS = [
       },
       {
         "name": "Heavy-Duty & Light-Duty Telescopic Steel Props Range",
-        "image": "/src/assets/images/scaffold-steel-prop-model-lineup.jpg",
+        "image": "src/assets/images/scaffold-steel-prop-model-lineup.jpg",
         "sizes": "Heavy-Duty (Ø48/Ø60 mm) / Light-Duty (Ø40/Ø48/Ø56/Ø60 mm) / 1.6 m – 5.0 m Heights",
         "sizeList": [
           "Heavy-Duty Props",
@@ -3096,40 +3096,40 @@ export const PRODUCTS = [
     "name": "Steel plank/board",
     "shortDescription": "Anti-slip perforated galvanized steel and structural aluminum walk boards with reinforcing stiffeners and heavy-duty end hooks.",
     "description": "Scaffold Planks and Platform Boards supplied by Tianjin Decent International Trade Co., Ltd. are engineered for high-durability working platforms across commercial, civil, and industrial scaffolding. Manufactured from high-strength pre-galvanized or hot-dip galvanized sheet steel with longitudinal box-channel ribs, as well as lightweight high-tensile extruded architectural aluminum alloy (6061-T6 / 6082-T6).\n\nFeaturing a non-slip perforated or ribbed traction surface that prevents slip hazards from water, oil, or mud accumulation, complete with heavy-duty cast and welded end hooks that lock firmly onto scaffolding ledgers and transoms.",
-    "heroImage": "/src/assets/images/scaffold-steel-plank-perforated.jpg",
+    "heroImage": "src/assets/images/scaffold-steel-plank-perforated.jpg",
     "gallery": [
       {
-        "src": "/src/assets/images/scaffold-steel-plank-perforated.jpg",
+        "src": "src/assets/images/scaffold-steel-plank-perforated.jpg",
         "title": "Perforated Anti-Slip Galvanized Steel Scaffold Plank",
         "note": "Precision-formed structural steel walk board with convex perforated traction holes, continuous longitudinal stiffeners, and boxed end channels for safe, slip-free worker staging."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-plank-hook-on.jpg",
+        "src": "src/assets/images/scaffold-steel-plank-hook-on.jpg",
         "title": "Hook-On Galvanized Steel Scaffold Planks with End Claws",
         "note": "Modular hook-on steel planks equipped with drop-forged end hooks and captive locking clips engineered to engage tubular scaffolding ledgers and transoms securely."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-plank-bundles.jpg",
+        "src": "src/assets/images/scaffold-steel-plank-bundles.jpg",
         "title": "Factory Bundled Stillage of Reinforced Steel Planks",
         "note": "High-density export stillage package of galvanized steel scaffold boards showing bottom reinforcement channel ribs, structural stiffeners, and stamped EN 12811 compliance codes."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-plank.jpg",
+        "src": "src/assets/images/scaffold-steel-plank.jpg",
         "title": "Pre-Galvanized Modular Scaffolding Walk Board",
         "note": "Lightweight high-load steel plank manufactured from high-yield pre-galvanized sheet steel with punched drain dimples for outdoor weathering resistance."
       },
       {
-        "src": "/src/assets/images/aluminum-platform-board-stack.jpg",
+        "src": "src/assets/images/aluminum-platform-board-stack.jpg",
         "title": "Structural Extruded Aluminum Scaffold Platform Planks",
         "note": "Precision-extruded structural aluminum scaffold platform planks with continuous anti-slip longitudinal traction ribs and cast safety end hooks."
       },
       {
-        "src": "/src/assets/images/aluminum-platform-board-hook-detail.jpg",
+        "src": "src/assets/images/aluminum-platform-board-hook-detail.jpg",
         "title": "Close-Up of Extruded Aluminum Profile & Triple Cast Hooks",
         "note": "Close-up engineering view of the extruded hollow-box aluminum profile with integrated traction grooves and reinforced triple end hook connections."
       },
       {
-        "src": "/src/assets/images/aluminum-platform-board-warehouse-stillage.jpg",
+        "src": "src/assets/images/aluminum-platform-board-warehouse-stillage.jpg",
         "title": "Export Stillage Bundles of Wrapped Aluminum Boards",
         "note": "High-density factory stillage stacks of protective film-wrapped aluminum scaffold boards with reinforced perimeter banding ready for export shipping."
       }
@@ -3209,30 +3209,30 @@ export const PRODUCTS = [
     "name": "Staircase/beam ladder/ladder",
     "shortDescription": "Modular steel scaffolding staircases, high-strength tubular beam ladders, and heavy-duty vertical access ladders for safe, compliant vertical jobsite transit.",
     "description": "Staircase, beam ladder, and ladder access solutions supplied by Tianjin Decent International Trade Co., Ltd. provide safe, ergonomic vertical transit and structural bridging between scaffold working levels, replacing unsafe vertical climbing with fully certified access configurations.\n\nOur range encompasses prefabricated modular steel and aluminum staircase units with non-slip perforated treads and matching safety handrails, parallel-chord 48.3 mm tubular steel beam ladders (lattice girders) for wide-span bridging and suspended access, and heavy-duty steel and aluminum personnel access ladders with slip-resistant rungs.",
-    "heroImage": "/src/assets/images/scaffold-staircase-tower-facade.jpg",
+    "heroImage": "src/assets/images/scaffold-staircase-tower-facade.jpg",
     "gallery": [
       {
-        "src": "/src/assets/images/scaffold-staircase-tower-facade.jpg",
+        "src": "src/assets/images/scaffold-staircase-tower-facade.jpg",
         "title": "Multi-Tier External Facade Scaffolding Staircase Tower",
         "note": "Complete modular personnel access staircase tower integrated into multi-story building facade scaffolding, featuring non-slip perforated treads and continuous safety handrails."
       },
       {
-        "src": "/src/assets/images/scaffold-staircase.jpg",
+        "src": "src/assets/images/scaffold-staircase.jpg",
         "title": "Modular Prefabricated Steel Staircase Unit with Hooks",
         "note": "Prefabricated modular steel access stairs with non-slip perforated treads and welded ledger hooks for rapid drop-in installation on standard scaffolding bays."
       },
       {
-        "src": "/src/assets/images/scaffold-beam-ladder-galvanized-yard.jpg",
+        "src": "src/assets/images/scaffold-beam-ladder-galvanized-yard.jpg",
         "title": "Hot-Dip Galvanized Scaffolding Beam Ladders Stillage",
         "note": "Parallel-chord 48.3 mm tubular steel beam ladders (lattice girders) stacked in factory dispatch yard, hot-dip galvanized to EN ISO 1461 for high-capacity bridging spans."
       },
       {
-        "src": "/src/assets/images/scaffold-steel-ladder-yellow.jpg",
+        "src": "src/assets/images/scaffold-steel-ladder-yellow.jpg",
         "title": "Painted Tubular Steel Scaffolding Access Ladder",
         "note": "Heavy-duty vertical steel access ladder with rectangular box-section stiles and welded anti-slip round tubular rungs finished in durable corrosion-resistant high-visibility yellow coating."
       },
       {
-        "src": "/src/assets/images/scaffold-access-ladder-bundles-galvanized.jpg",
+        "src": "src/assets/images/scaffold-access-ladder-bundles-galvanized.jpg",
         "title": "Industrial Access Ladders with Safety Footing Shoes",
         "note": "Export-strapped factory bundles of industrial heavy-duty access ladders fitted with high-grip grooved safety rubber feet and deeply serrated slip-resistant rungs."
       }
@@ -3312,35 +3312,35 @@ export const PRODUCTS = [
     "name": "Couplers",
     "shortDescription": "Drop-forged and pressed steel scaffolding couplers (Fixed 90°, Swivel 360°, Sleeve, Putlog, Girder, and Board Retaining Clamps) certified to EN 74-1 Class B and BS 1139.",
     "description": "Scaffolding Couplers supplied by Tianjin Decent International Trade Co., Ltd. are engineered for high slip resistance, rigidity, and rapid assembly across tube & coupler scaffolding, structural bracing, and modular falsework grids.\n\nManufactured from drop-forged high-tensile carbon steel and heavy pressed steel, equipped with Grade 8.8 forged T-bolts and flanged hex nuts. Conforming to EN 74-1 Class B and BS 1139, our comprehensive couplers range includes fixed right-angle double couplers, 360° universal swivel couplers, board retaining clamps (BRC), girder beam clamps, external sleeve couplers, and putlog single clamps with hot-dip galvanized or zinc electroplated finish.",
-    "heroImage": "/src/assets/images/scaffold-couplers-catalog-lineup.webp",
+    "heroImage": "src/assets/images/scaffold-couplers-catalog-lineup.webp",
     "gallery": [
       {
-        "src": "/src/assets/images/scaffold-couplers-comprehensive-range.jpg",
+        "src": "src/assets/images/scaffold-couplers-comprehensive-range.jpg",
         "title": "Comprehensive Scaffolding Couplers & Clamps Range",
         "note": "Full modular fitting lineup: Fixed clamp (90° double), Swivel clamp (360°), Board retaining clamp (BRC), Girder clamp (beam clamp), Sleeve clamp, and Putlog single clamp."
       },
       {
-        "src": "/src/assets/images/scaffold-coupler-right-angle-pair.jpg",
+        "src": "src/assets/images/scaffold-coupler-right-angle-pair.jpg",
         "title": "Drop-Forged Right-Angle Couplers (90° Double Clamps)",
         "note": "Precision heavy-duty drop-forged right-angle double couplers (EN 74-1 Class B) engineered for orthogonal 90-degree tube connections with guaranteed slip resistance exceeding 15 kN."
       },
       {
-        "src": "/src/assets/images/scaffold-coupler-swivel-detail.jpg",
+        "src": "src/assets/images/scaffold-coupler-swivel-detail.jpg",
         "title": "Drop-Forged 360° Universal Swivel Coupler",
         "note": "Drop-forged carbon steel universal swivel coupler allowing two 48.3 mm tubes to rotate and clamp at any arbitrary angle for diagonal sway and plan bracing."
       },
       {
-        "src": "/src/assets/images/scaffold-coupler-sleeve-detail.jpg",
+        "src": "src/assets/images/scaffold-coupler-sleeve-detail.jpg",
         "title": "Sleeve Coupler (Pressed) EN 74 - 1 B",
         "note": "Pressed steel external sleeve coupler with dual Grade 8.8 bolts, engineered for concentric end-to-end joining of 48.3 mm scaffolding tubes conforming to EN 74-1 Class B."
       },
       {
-        "src": "/src/assets/images/scaffold-coupler-board-retaining-clamp.jpg",
+        "src": "src/assets/images/scaffold-coupler-board-retaining-clamp.jpg",
         "title": "Board Retaining Clamp (BRC / Timber Board Clamp)",
         "note": "Heavy-duty pressed steel board retaining clamp (BRC), engineered to secure timber boards and steel planks firmly against ledgers to eliminate wind uplift."
       },
       {
-        "src": "/src/assets/images/fitting-beam-clamp.jpg",
+        "src": "src/assets/images/fitting-beam-clamp.jpg",
         "title": "Drop-Forged Girder Coupler / Beam Clamp (SK Clamp)",
         "note": "Drop-forged girder coupler designed to anchor 48.3 mm scaffold tubes in pairs directly to structural H/I-beam flanges, delivering slip resistance exceeding 30 kN per pair."
       }
@@ -3423,9 +3423,9 @@ export const PRODUCTS = [
     "tagline": "Hot Rolled / Cold drawn / Galvanized Steel Wire Rod / Wire",
     "shortDescription": "Hot Rolled / Cold drawn / Galvanized Steel Wire Rod & Wire (SAE1006 / SAE1008, 5.5–14 mm).",
     "description": "Carbon steel wire rod in the low carbon steel wire commonly known as soft wire, medium and high carbon steel wire commonly known as hard wire. Wire rod is mainly used as drawing blank, but also directly used as building materials and machine parts.\n\nOur company sells hot-rolled carbon steel wire rod, ASTM A510/A510M standard, material SAE1006, SAE1008, diameter 5.5mm, 6mm, 6.5mm, 8mm, 10mm, 12mm, 14mm. Manufactured under strict quality controls with uniform dimensions, consistent coil weight, and full Mill Test Certificates.",
-    "heroImage": "/src/assets/images/hot-rolled-cold-drawn-galvanized-wire-rod.jpg",
+    "heroImage": "src/assets/images/hot-rolled-cold-drawn-galvanized-wire-rod.jpg",
     "gallery": [
-      "/src/assets/images/hot-rolled-cold-drawn-galvanized-wire-rod.jpg"
+      "src/assets/images/hot-rolled-cold-drawn-galvanized-wire-rod.jpg"
     ],
     "specifications": [
       {
@@ -3504,11 +3504,11 @@ export const PRODUCTS = [
     "tagline": "Continuous High-Speed Mill Rolled Carbon Steel Wire Rod",
     "shortDescription": "High-speed rolling mill carbon steel wire rod with tight dimensional tolerances (±0.1 mm) and uniform metallurgical microstructure (SAE 1006 / 1008).",
     "description": "High speed wire rod manufactured on continuous high-speed block finishing mills with controlled Stelmor cooling. Sourced in low, medium, and high carbon grades engineered for subsequent high-speed drawing, cold heading, and precision spring fabrication.\n\nUniform mechanical properties along the entire coil length, minimal scale formation, and strict diameter tolerance guarantees optimal productivity on automated drawing blocks.",
-    "heroImage": "/src/assets/images/high-speed-wire-rod-spool.jpg",
+    "heroImage": "src/assets/images/high-speed-wire-rod-spool.jpg",
     "gallery": [
-      "/src/assets/images/high-speed-wire-rod-spool.jpg",
-      "/src/assets/images/high-speed-wire-rod-factory.jpg",
-      "/src/assets/images/high-speed-wire-rod-coil.jpg"
+      "src/assets/images/high-speed-wire-rod-spool.jpg",
+      "src/assets/images/high-speed-wire-rod-factory.jpg",
+      "src/assets/images/high-speed-wire-rod-coil.jpg"
     ],
     "specifications": [
       {
@@ -3585,10 +3585,10 @@ export const PRODUCTS = [
     "tagline": "Hot-Rolled General Purpose Carbon Steel Wire Rod",
     "shortDescription": "Hot-rolled general purpose carbon steel wire rod for construction ties, nail production, and welded wire mesh (Q195 / Q235 / SAE 1008).",
     "description": "Ordinary wire rod produced by standard hot rolling processes for general construction, fabrication, and basic wire conversion applications. Tianjin Decent supplies ordinary wire rods with consistent carbon content and reliable weldability.\n\nCommonly utilized for construction tie wires, masonry reinforcement, nail and screw manufacturing, and wire mesh fabrication across international export markets.",
-    "heroImage": "/src/assets/images/ordinary-wire-rod-production.jpg",
+    "heroImage": "src/assets/images/ordinary-wire-rod-production.jpg",
     "gallery": [
-      "/src/assets/images/ordinary-wire-rod-production.jpg",
-      "/src/assets/images/steel-wire-rod.jpg"
+      "src/assets/images/ordinary-wire-rod-production.jpg",
+      "src/assets/images/steel-wire-rod.jpg"
     ],
     "specifications": [
       {
@@ -3658,7 +3658,7 @@ export const SCAFFOLDING_FITTINGS_CATALOG = [
   {
     "name": "Drop-Forged Swivel Coupler",
     "standard": "EN 74-1 Class B Certified",
-    "image": "/src/assets/images/scaffold-coupler-swivel-detail.jpg",
+    "image": "src/assets/images/scaffold-coupler-swivel-detail.jpg",
     "tubeDiameter": "48.3 mm × 48.3 mm",
     "tighteningTorque": "54 Nm",
     "slipLoad": "≥ 15.0 kN (Class B requirement)",
@@ -3670,7 +3670,7 @@ export const SCAFFOLDING_FITTINGS_CATALOG = [
   {
     "name": "Drop-Forged Right-Angle (Double) Coupler",
     "standard": "EN 74-1 Class B Certified",
-    "image": "/src/assets/images/scaffold-coupler-right-angle-pair.jpg",
+    "image": "src/assets/images/scaffold-coupler-right-angle-pair.jpg",
     "tubeDiameter": "48.3 mm × 48.3 mm",
     "tighteningTorque": "54 Nm",
     "slipLoad": "≥ 15.0 kN (Class B requirement)",
@@ -3682,7 +3682,7 @@ export const SCAFFOLDING_FITTINGS_CATALOG = [
   {
     "name": "Drop-Forged Putlog Coupler (Single Coupler)",
     "standard": "EN 74-1 / BS 1139 Certified",
-    "image": "/src/assets/images/fitting-putlog-coupler-client.png",
+    "image": "src/assets/images/fitting-putlog-coupler-client.png",
     "tubeDiameter": "48.3 mm × 48.3 mm",
     "tighteningTorque": "54 Nm",
     "slipLoad": "Working Load Limit (WLL) 6.25 kN",
@@ -3694,7 +3694,7 @@ export const SCAFFOLDING_FITTINGS_CATALOG = [
   {
     "name": "Board Retaining Clamp (BRC)",
     "standard": "BS 1139 / EN 74 Compliant",
-    "image": "/src/assets/images/scaffold-coupler-board-retaining-clamp.jpg",
+    "image": "src/assets/images/scaffold-coupler-board-retaining-clamp.jpg",
     "tubeDiameter": "48.3 mm Tube to 38 mm / 50 mm Timber Board",
     "tighteningTorque": "30 Nm",
     "slipLoad": "Uplift resistance ≥ 5.0 kN",
@@ -3706,7 +3706,7 @@ export const SCAFFOLDING_FITTINGS_CATALOG = [
   {
     "name": "Sleeve Coupler (Pressed) EN 74 - 1 B",
     "standard": "EN 74-1 Class B Certified",
-    "image": "/src/assets/images/fitting-sleeve-coupler.jpg",
+    "image": "src/assets/images/fitting-sleeve-coupler.jpg",
     "tubeDiameter": "48.3 mm OD External",
     "tighteningTorque": "54 Nm",
     "slipLoad": "Tensile ≥ 3.0 kN | Bending ≥ 1.4 kN·m",
@@ -3718,7 +3718,7 @@ export const SCAFFOLDING_FITTINGS_CATALOG = [
   {
     "name": "Drop-Forged Girder Coupler / Beam Clamp (SK Clamp)",
     "standard": "BS 1139 / EN 74 Certified",
-    "image": "/src/assets/images/fitting-beam-clamp.jpg",
+    "image": "src/assets/images/fitting-beam-clamp.jpg",
     "tubeDiameter": "48.3 mm Scaffolding Tube to Steel Flange",
     "tighteningTorque": "54 Nm",
     "slipLoad": "Working Load 30 kN per pair",
@@ -3833,7 +3833,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "hot-dip-galvanized-steel-pipe",
     "specification": "DN15-DN300",
     "uses": "Widely used in water, gas, air, oil and steam and other low-pressure fluid transportation and mechanical structure",
-    "image": "/src/assets/images/hot-dip-galvanized-steel-pipe.jpg",
+    "image": "src/assets/images/hot-dip-galvanized-steel-pipe.jpg",
     "checked": true
   },
   {
@@ -3841,7 +3841,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "black-carbon-steel-round-pipe",
     "specification": "DN15-DN300",
     "uses": "Widely used in water, gas, air, oil and steam and other low-pressure fluid transportation and mechanical structure",
-    "image": "/src/assets/images/black-carbon-steel-round-pipe-bundles.webp?v=2",
+    "image": "src/assets/images/black-carbon-steel-round-pipe-bundles.webp?v=2",
     "checked": true
   },
   {
@@ -3849,7 +3849,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "straight-seam-welded-steel-pipe",
     "specification": "DN15-DN300",
     "uses": "Widely used in water, gas, air, oil and steam and other low-pressure fluid transportation and mechanical structure; oil & gas line pipe, rotary pressure drill pipe",
-    "image": "/src/assets/images/straight-seam-welded-steel-pipe.jpg",
+    "image": "src/assets/images/straight-seam-welded-steel-pipe.jpg",
     "checked": true
   },
   {
@@ -3857,7 +3857,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "plastic-coated-composite-steel-pipe",
     "specification": "DN15-DN300",
     "uses": "Widely used in drinking water supply, industrial clean water, and corrosion-resistant pipeline networks",
-    "image": "/src/assets/images/plastic-coated-composite-steel-pipe.jpg",
+    "image": "src/assets/images/plastic-coated-composite-steel-pipe.jpg",
     "checked": false
   },
   {
@@ -3865,7 +3865,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "plastic-coated-composite-steel-pipe",
     "specification": "Plastic composite pipe: DN15-DN2000 | Socket-coated tubes: DN100-DN1600",
     "uses": "Widely used in fire water supply systems, building water supply transportation, chemical fluid transportation, threading protection and other fields",
-    "image": "/src/assets/images/plastic-coated-composite-steel-pipe.jpg",
+    "image": "src/assets/images/plastic-coated-composite-steel-pipe.jpg",
     "checked": true
   },
   {
@@ -3873,7 +3873,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "galvanized-seamless-steel-pipe",
     "specification": "DN22-DN325",
     "uses": "Widely used in construction, electric power, petrochemical and other fields; building load-bearing structures, bridges, steel structures and power transmission",
-    "image": "/src/assets/images/galvanized-seamless-steel-pipe.jpg",
+    "image": "src/assets/images/galvanized-seamless-steel-pipe.jpg",
     "checked": true
   },
   {
@@ -3881,7 +3881,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "seamless-steel-pipes",
     "specification": "DN15-DN300 / Custom Wall",
     "uses": "Food & beverage processing, medical sanitation, marine offshore engineering, and high-corrosion chemical fluid transportation",
-    "image": "/src/assets/images/seamless-steel-pipes.jpg",
+    "image": "src/assets/images/seamless-steel-pipes.jpg",
     "checked": false
   },
   {
@@ -3889,7 +3889,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "spiral-submerged-arc-welded-steel-pipe",
     "specification": "φ219-2020mm, thickness up to 20mm",
     "uses": "Mainly used for oil, natural gas and other pressure-bearing long-distance pipelines, water, gas, air, heating steam, and piling structures",
-    "image": "/src/assets/images/spiral-submerged-arc-welded-steel-pipe.jpg",
+    "image": "src/assets/images/spiral-submerged-arc-welded-steel-pipe.jpg",
     "checked": true
   },
   {
@@ -3897,7 +3897,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "hot-dip-galvanized-square-rectangular-pipe",
     "specification": "25x25mm-200x200mm, 25x50mm-150x200mm",
     "uses": "Widely used in curtain wall, construction, machinery manufacturing, shipbuilding, photovoltaic support, steel structure engineering, automobile chassis",
-    "image": "/src/assets/images/hot-dip-galvanized-square-rectangular-pipe.webp",
+    "image": "src/assets/images/hot-dip-galvanized-square-rectangular-pipe.webp",
     "checked": true
   },
   {
@@ -3905,7 +3905,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "black-carbon-steel-square-rectangular-pipe",
     "specification": "25x25mm-400x400mm, 25x40mm-300x500mm",
     "uses": "Widely used in steel structure construction, machinery manufacturing, construction engineering, automobile manufacturing, shipbuilding, electric power",
-    "image": "/src/assets/images/black-carbon-steel-square-rectangular-pipe.webp",
+    "image": "src/assets/images/black-carbon-steel-square-rectangular-pipe.webp",
     "checked": true
   },
   {
@@ -3913,7 +3913,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "couplers",
     "specification": "Elbows, tees, reducers, couplings, flanges",
     "uses": "Pipeline connection, direction changing, branching and high-pressure sealing across industrial fluid distribution networks",
-    "image": "/src/assets/images/scaffold-tubes-fittings.jpg",
+    "image": "src/assets/images/scaffold-tubes-fittings.jpg",
     "checked": false
   },
   {
@@ -3921,7 +3921,7 @@ export const YFGG_PIPE_PRODUCTS = [
     "slug": "ringlock-system",
     "specification": "Ø 48.3 mm x 3.2 mm / Q355 Grade",
     "uses": "Heavy civil bridge shoring, building facade access, power plant maintenance, and industrial high-load falsework support",
-    "image": "/src/assets/images/ringlock-scaffolding.jpg",
+    "image": "src/assets/images/ringlock-scaffolding.jpg",
     "checked": false
   }
 ];

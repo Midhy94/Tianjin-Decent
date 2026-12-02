@@ -4,7 +4,7 @@
  */
 
 import { SITE_CONFIG, getWhatsAppUrl, getWhatsAppIconSvg } from '../config.js';
-import logoUrl from '../../assets/images/T-D-Logo.png';
+const logoUrl = 'src/assets/images/T-D-Logo.png';
 
 export function initFooter() {
   const footerPlaceholder = document.getElementById('footer-placeholder');
@@ -21,7 +21,7 @@ export function initFooter() {
           
           <!-- Col 1: Brand & Logistics Lockup -->
           <div class="footer-brand">
-            <a href="/index.html" class="footer-brand__lockup" aria-label="TIANJIN DECENT Homepage">
+            <a href="index.html" class="footer-brand__lockup" aria-label="TIANJIN DECENT Homepage">
               <img src="${logoUrl}" alt="TIANJIN DECENT Logo" class="footer-brand__logo" />
               <div class="footer-brand__text">
                 <span class="footer-brand__name">TIANJIN DECENT</span>
@@ -41,11 +41,11 @@ export function initFooter() {
           <div class="footer-col">
             <div class="footer-col__title">Products</div>
             <ul class="footer-links">
-              <li><a href="/products.html?category=steel-plate-sheet" class="footer-link">Steel Plate &amp; Sheet</a></li>
-              <li><a href="/products.html?category=steel-section-profile" class="footer-link">Steel Section &amp; Profile</a></li>
-              <li><a href="/products.html?category=steel-pipe-tube" class="footer-link">Steel Pipe &amp; Tube</a></li>
-              <li><a href="/products.html?category=scaffolding-accessories" class="footer-link">Scaffolding &amp; Systems</a></li>
-              <li><a href="/products.html?category=steel-wire-rod" class="footer-link">Steel Wire &amp; Rod</a></li>
+              <li><a href="products.html?category=steel-plate-sheet" class="footer-link">Steel Plate &amp; Sheet</a></li>
+              <li><a href="products.html?category=steel-section-profile" class="footer-link">Steel Section &amp; Profile</a></li>
+              <li><a href="products.html?category=steel-pipe-tube" class="footer-link">Steel Pipe &amp; Tube</a></li>
+              <li><a href="products.html?category=scaffolding-accessories" class="footer-link">Scaffolding &amp; Systems</a></li>
+              <li><a href="products.html?category=steel-wire-rod" class="footer-link">Steel Wire &amp; Rod</a></li>
             </ul>
           </div>
 
@@ -53,10 +53,10 @@ export function initFooter() {
           <div class="footer-col">
             <div class="footer-col__title">Company</div>
             <ul class="footer-links">
-              <li><a href="/about.html" class="footer-link">About Tianjin Decent</a></li>
-              <li><a href="/quality.html" class="footer-link">Quality &amp; Testing (EN 10204)</a></li>
-              <li><a href="/solutions.html" class="footer-link">Engineering Solutions</a></li>
-              <li><a href="/contact.html" class="footer-link">Contact &amp; RFQ Desk</a></li>
+              <li><a href="about.html" class="footer-link">About Tianjin Decent</a></li>
+              <li><a href="quality.html" class="footer-link">Quality &amp; Testing (EN 10204)</a></li>
+              <li><a href="solutions.html" class="footer-link">Engineering Solutions</a></li>
+              <li><a href="contact.html" class="footer-link">Contact &amp; RFQ Desk</a></li>
             </ul>
           </div>
 

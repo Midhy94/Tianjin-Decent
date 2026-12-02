@@ -6,7 +6,7 @@
   <title>Product Specification — TIANJIN DECENT INTERNATIONAL TRADE CO., LTD.</title>
   <meta name="description" content="Technical specification, dimensional data, standards compliance, and quotation sheet from TIANJIN DECENT INTERNATIONAL TRADE CO., LTD." />
   
-  <link rel="icon" type="image/png" href="/src/assets/images/T-D-Logo.png" />
+  <link rel="icon" type="image/png" href="src/assets/images/T-D-Logo.png" />
   <link rel="stylesheet" href="/src/css/tokens.css" />
   <link rel="stylesheet" href="/src/css/base.css" />
   <link rel="stylesheet" href="/src/css/components.css" />
@@ -706,13 +706,13 @@
         
         <!-- Breadcrumbs -->
         <div class="breadcrumb-row" id="breadcrumb">
-          <a href="/index.html">Home</a>
+          <a href="index.html">Home</a>
           <span>/</span>
-          <a href="/products.html">Products</a>
+          <a href="products.html">Products</a>
           <span>/</span>
-          <span id="bc-category"><a href="/products.html">Category</a></span>
+          <span id="bc-category"><a href="products.html">Category</a></span>
           <span id="bc-sub-sep" style="display: none;">/</span>
-          <span id="bc-subcategory" style="display: none;"><a href="/products.html">Subcategory</a></span>
+          <span id="bc-subcategory" style="display: none;"><a href="products.html">Subcategory</a></span>
           <span>/</span>
           <span id="bc-product" style="color: var(--color-ink); font-weight: 600;">Product</span>
         </div>
@@ -723,7 +723,7 @@
           <div class="detail-media">
             <div class="detail-image-card">
               <div class="detail-slider-stage" id="slider-stage">
-                <img id="product-img" src="/src/assets/images/hr-steel-coils.webp" alt="Product Specification" class="detail-image" />
+                <img id="product-img" src="src/assets/images/hr-steel-coils.webp" alt="Product Specification" class="detail-image" />
                 <button type="button" class="slider-arrow slider-arrow--prev" id="slider-prev-btn" aria-label="Previous image" style="display: none;">
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                     <polyline points="15 18 9 12 15 6"></polyline>
@@ -776,8 +776,8 @@
           <!-- Right Column: Product Technical Data -->
           <div class="detail-info">
             <div id="product-tax-badges" style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
-              <a id="badge-cat" href="/products.html" class="tech-tag tech-tag--blue" style="text-decoration: none;">Category</a>
-              <a id="badge-sub" href="/products.html" class="tech-tag" style="display: none; text-decoration: none;">Subcategory</a>
+              <a id="badge-cat" href="products.html" class="tech-tag tech-tag--blue" style="text-decoration: none;">Category</a>
+              <a id="badge-sub" href="products.html" class="tech-tag" style="display: none; text-decoration: none;">Subcategory</a>
             </div>
             <h1 class="detail-title" id="product-name">Loading Technical Specifications...</h1>
             
@@ -899,7 +899,7 @@
             <span class="tech-tag tech-tag--blue" style="margin-bottom: 8px; display: inline-block;">PRODUCT HIERARCHY</span>
             <h2 class="heading-display-md" id="related-heading">Related Products</h2>
           </div>
-          <a id="related-view-all" href="/products.html" class="btn btn--secondary-pill">
+          <a id="related-view-all" href="products.html" class="btn btn--secondary-pill">
             View All in Category →
           </a>
         </div>
@@ -1002,7 +1002,7 @@
     // Normalize gallery items (support string or object with title and note)
     const rawGallery = (product.gallery && product.gallery.length > 0)
       ? product.gallery
-      : [product.heroImage || '/src/assets/images/hr-steel-coils.webp'];
+      : [product.heroImage || 'src/assets/images/hr-steel-coils.webp'];
 
     const galleryItems = rawGallery.map((item, idx) => {
       if (typeof item === 'string') {
@@ -1227,7 +1227,7 @@
       // Populate Breadcrumb
       const bcCat = document.getElementById('bc-category');
       if (bcCat) {
-        bcCat.innerHTML = `<a href="/products.html?category=${product.category}">${catName}</a>`;
+        bcCat.innerHTML = `<a href="products.html?category=${product.category}">${catName}</a>`;
       }
 
       const bcSubSep = document.getElementById('bc-sub-sep');
@@ -1237,7 +1237,7 @@
         if (bcSubSep) bcSubSep.style.display = 'inline';
         if (bcSub) {
           bcSub.style.display = 'inline';
-          bcSub.innerHTML = `<a href="/products.html?category=${product.category}&subcategory=${encodeURIComponent(product.subcategory)}">${t(product.subcategory)}</a>`;
+          bcSub.innerHTML = `<a href="products.html?category=${product.category}&subcategory=${encodeURIComponent(product.subcategory)}">${t(product.subcategory)}</a>`;
         }
       } else {
         if (bcSubSep) bcSubSep.style.display = 'none';
@@ -1250,14 +1250,14 @@
       const badgeCat = document.getElementById('badge-cat');
       if (badgeCat) {
         badgeCat.textContent = catName;
-        badgeCat.href = `/products.html?category=${product.category}`;
+        badgeCat.href = `products.html?category=${product.category}`;
       }
 
       const badgeSub = document.getElementById('badge-sub');
       if (badgeSub && product.subcategory) {
         badgeSub.style.display = 'inline-block';
         badgeSub.textContent = t(product.subcategory);
-        badgeSub.href = `/products.html?category=${product.category}&subcategory=${encodeURIComponent(product.subcategory)}`;
+        badgeSub.href = `products.html?category=${product.category}&subcategory=${encodeURIComponent(product.subcategory)}`;
       }
 
       // Populate Product Title & Focused Description Overview
@@ -1516,14 +1516,14 @@
           relatedSection.style.display = 'block';
           if (relatedHeading) relatedHeading.textContent = `${t('Related in')} ${catName}`;
           if (relatedViewAll) {
-            relatedViewAll.href = `/products.html?category=${product.category}`;
+            relatedViewAll.href = `products.html?category=${product.category}`;
             relatedViewAll.textContent = `${t('View All')} ${catName} →`;
           }
 
           relatedGrid.innerHTML = related.map(rel => {
             const relPrimaryStd = rel.standards && rel.standards[0] ? rel.standards[0].name.split('/')[0].trim() : 'ISO 9001';
             return `
-              <a href="/product.html?id=${rel.slug}" class="product-card">
+              <a href="product.html?id=${rel.slug}" class="product-card">
                 <div class="product-card__img-wrap">
                   <img src="${rel.heroImage}" alt="${t(rel.name)}" class="product-card__img" loading="lazy" />
                 </div>

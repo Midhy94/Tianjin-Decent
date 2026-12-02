@@ -5,7 +5,7 @@
 
 import { SITE_CONFIG, getWhatsAppUrl, getWhatsAppIconSvg } from '../config.js';
 import { PRODUCT_HIERARCHY, PRODUCTS, getAllCategories } from '../data/products.js';
-import logoUrl from '../../assets/images/T-D-Logo.png';
+const logoUrl = 'src/assets/images/T-D-Logo.png';
 import { initPageLoader } from './loader.js';
 import { initI18n, getStoredLanguage, getFlagSvg, t } from '../i18n/i18n.js';
 
@@ -30,11 +30,11 @@ export function initNav() {
                    PRODUCTS[0];
       const specVal = (prod.specifications && prod.specifications[0]) ? prod.specifications[0].value : 'Certified Standard';
       const usesVal = prod.shortDescription || (prod.applications && prod.applications[0]) || '';
-      const imgVal = prod.heroImage || '/src/assets/images/hr-steel-coils.webp';
+      const imgVal = prod.heroImage || 'src/assets/images/hr-steel-coils.webp';
       const isInitialActive = cat.id === 'steel-plate-sheet' && idx === 0 ? 'is-active' : '';
 
       return `
-        <a href="/product.html?id=${prod.slug}" 
+        <a href="product.html?id=${prod.slug}" 
            class="mega-menu-item ${isInitialActive}" 
            data-slug="${prod.slug}"
            data-name="${subcat}"
@@ -53,7 +53,7 @@ export function initNav() {
     return `
       <div class="mega-menu-cat-group">
         <div class="mega-menu-cat-header">
-          <a href="/products.html?category=${cat.id}" class="mega-menu-cat-title">
+          <a href="products.html?category=${cat.id}" class="mega-menu-cat-title">
             ${cat.name}
           </a>
         </div>
@@ -63,9 +63,10 @@ export function initNav() {
   }).join('');
 
   // Main navigation items
+  const currentPage = (currentPath.split('/').pop() || 'index.html').toLowerCase();
   const navLinksHtml = SITE_CONFIG.navLinks.map(link => {
-    const isHome = link.href === '/index.html' && (currentPath === '/' || currentPath === '/index.html');
-    const isActive = isHome || currentPath === link.href;
+    const targetPage = link.href.replace(/^\.?\//, '').toLowerCase();
+    const isActive = currentPage === targetPage || (currentPage === '' && targetPage === 'index.html');
     const activeClass = isActive ? 'nav-link--active' : '';
 
     if (link.hasDropdown) {
@@ -84,7 +85,7 @@ export function initNav() {
               <div class="mega-menu__header-title">
                 <strong>Industrial Products Catalog</strong>
               </div>
-              <a href="/products.html" class="mega-menu__view-all">
+              <a href="products.html" class="mega-menu__view-all">
                 Browse All Products →
               </a>
             </div>
@@ -131,7 +132,7 @@ export function initNav() {
                     </div>
 
                     <div class="mega-preview-card__footer">
-                      <a href="/product.html?id=${defaultProduct.slug}" class="btn btn--primary btn--sm" id="mega-preview-cta">
+                      <a href="product.html?id=${defaultProduct.slug}" class="btn btn--primary btn--sm" id="mega-preview-cta">
                         View Technical Specifications →
                       </a>
                     </div>
@@ -166,7 +167,7 @@ export function initNav() {
       <div class="container site-header__inner">
         
         <!-- Brand Identity -->
-        <a href="/index.html" class="site-brand" aria-label="TIANJIN DECENT Homepage">
+        <a href="index.html" class="site-brand" aria-label="TIANJIN DECENT Homepage">
           <img src="${logoUrl}" alt="TIANJIN DECENT Logo" class="site-brand__logo" />
           <div class="site-brand__text">
             <span class="site-brand__name">TIANJIN DECENT</span>
@@ -229,7 +230,7 @@ export function initNav() {
             ${getWhatsAppIconSvg(20)}
           </a>
 
-          <a href="/contact.html" class="btn btn--primary">
+          <a href="contact.html" class="btn btn--primary">
             ${t('Request Quote')}
           </a>
 
@@ -249,13 +250,13 @@ export function initNav() {
       <!-- Mobile Navigation Drawer -->
       <div class="mobile-drawer" id="mobile-drawer">
         <nav class="mobile-nav-list">
-          <a href="/index.html" class="mobile-nav-link">Home</a>
-          <a href="/products.html" class="mobile-nav-link">All Products & Specifications</a>
+          <a href="index.html" class="mobile-nav-link">Home</a>
+          <a href="products.html" class="mobile-nav-link">All Products & Specifications</a>
           
           <!-- Mobile Products Hierarchy Groups -->
           ${PRODUCT_HIERARCHY.map(cat => `
             <div class="mobile-sub-group">
-              <a href="/products.html?category=${cat.id}" class="mobile-sub-group__title-link">
+              <a href="products.html?category=${cat.id}" class="mobile-sub-group__title-link">
                 <span class="mobile-sub-group__title">${cat.name}</span>
               </a>
               <div class="mobile-sub-links">
@@ -265,7 +266,7 @@ export function initNav() {
                                PRODUCTS.find(p => p.category === cat.id) ||
                                PRODUCTS[0];
                   return `
-                    <a href="/product.html?id=${prod.slug}" class="mobile-sub-link">
+                    <a href="product.html?id=${prod.slug}" class="mobile-sub-link">
                       <span>${subcat}</span>
                     </a>
                   `;
@@ -274,10 +275,10 @@ export function initNav() {
             </div>
           `).join('')}
 
-          <a href="/quality.html" class="mobile-nav-link">Quality & Certified Testing</a>
-          <a href="/solutions.html" class="mobile-nav-link">Applications & Projects</a>
-          <a href="/about.html" class="mobile-nav-link">About Tianjin Decent</a>
-          <a href="/contact.html" class="mobile-nav-link">B2B Quotation Desk</a>
+          <a href="quality.html" class="mobile-nav-link">Quality & Certified Testing</a>
+          <a href="solutions.html" class="mobile-nav-link">Applications & Projects</a>
+          <a href="about.html" class="mobile-nav-link">About Tianjin Decent</a>
+          <a href="contact.html" class="mobile-nav-link">B2B Quotation Desk</a>
         </nav>
 
         <!-- Mobile Language Selector -->
@@ -315,7 +316,7 @@ export function initNav() {
             ${getWhatsAppIconSvg(20)}
             <span>Direct WhatsApp Chat (${SITE_CONFIG.whatsappNumber})</span>
           </a>
-          <a href="/contact.html" class="btn btn--primary btn--lg" style="width: 100%;">
+          <a href="contact.html" class="btn btn--primary btn--lg" style="width: 100%;">
             Submit B2B Inquiry
           </a>
         </div>
@@ -463,7 +464,7 @@ export function initNav() {
       if (previewBadge && cat) previewBadge.textContent = t(cat);
       if (previewSpec) previewSpec.textContent = t(spec);
       if (previewUses) previewUses.textContent = t(uses);
-      if (previewCta) previewCta.href = `/product.html?id=${slug}`;
+      if (previewCta) previewCta.href = `product.html?id=${slug}`;
 
       if (previewImg && img && previewImg.getAttribute('src') !== img) {
         previewImg.style.opacity = '0.3';

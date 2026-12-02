@@ -27,12 +27,12 @@ export const SITE_CONFIG = {
   
   // Navigation Routes
   navLinks: [
-    { label: 'Home', href: '/index.html' },
-    { label: 'Products', href: '/products.html', hasDropdown: true },
-    { label: 'Quality & Testing', href: '/quality.html' },
-    { label: 'Solutions', href: '/solutions.html' },
-    { label: 'About Us', href: '/about.html' },
-    { label: 'Contact', href: '/contact.html' },
+    { label: 'Home', href: 'index.html' },
+    { label: 'Products', href: 'products.html', hasDropdown: true },
+    { label: 'Quality & Testing', href: 'quality.html' },
+    { label: 'Solutions', href: 'solutions.html' },
+    { label: 'About Us', href: 'about.html' },
+    { label: 'Contact', href: 'contact.html' },
   ],
 };
 

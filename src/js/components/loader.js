@@ -3,7 +3,7 @@
  * Executive Page Loader Animation Component
  */
 
-import logoUrl from '../../assets/images/T-D-Logo.png';
+const logoUrl = 'src/assets/images/T-D-Logo.png';
 
 export function initPageLoader() {
   let loader = document.getElementById('page-loader');
