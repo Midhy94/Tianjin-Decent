@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# OS & system-generated files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Build / client archive packages
+*.zip
+Tianjin-Decent-Website-Build.zip
